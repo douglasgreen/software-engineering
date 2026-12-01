@@ -1,6 +1,6 @@
 # The Craft of Software Engineering — Book Outline
 
-**Status:** Stage 0 basic plan. The title, author, genre, part structure, chapter grid, back matter, and budget are fixed. Each chapter entry is a planning brief, not a Stage 1 section plan. No manuscript files are seeded. Stage 1 expands the entries without changing the companion boundary in §1.7.
+**Status:** Stage 1 complete plan. The title, author, genre, part structure, chapter grid, back matter, visual program, table register, and budget are fixed. Every chapter entry includes a Stage 1 plan: numbered sections, opening, feature box, debate, worked example, action checklist, visuals and tables, exercises, further reading, and connections. No manuscript files are seeded; Stage 2 creates them.
 
 **Authority.** This file is the book plan. [`status.md`](status.md) is the current state. [`visuals.md`](visuals.md) is the visual register. The invariant process is [`docs/writing-process.md`](docs/writing-process.md).
 
@@ -89,7 +89,7 @@ This volume owns the practical question — what a team should do, in what order
 
 **Reading the pair.** The two volumes can be read in three orders: *paired* (read each part of this book with the matching part of the companion), *practice first* (read this book, then the companion for the theory behind the practices), or *theory first* (read the companion, then return here for the decisions it enables). The part pairing is: 1↔1, 2↔2, 3↔3, 4↔4, 5↔5, 6↔6. The chapter-level companion anchors below make the paired path usable without a second table of contents.
 
-**Stage 1 instruction.** Before sealing the detailed outline, read the companion outline’s chapter grid and topic ledger. For every chapter, write the companion anchor and a one-line “do not duplicate” note. If a section cannot be assigned to one owner, split it: state the practical decision here and the theoretical result there. Do not solve an overlap by writing the same explanation twice.
+**Stage 1 check (complete).** The companion outline’s chapter grid and topic ledger were read before the detailed entries were sealed. Every chapter has a companion anchor and a do-not-duplicate boundary. If a later revision cannot assign a section to one owner, split it: state the practical decision here and the theoretical result there. Do not solve an overlap by writing the same explanation twice.
 
 ---
 
@@ -153,13 +153,13 @@ The plan is **Medium** by the template’s length bands: 24 chapters in six part
 
 **Visuals/data:** none.
 
-**Stage 1 to add:** section and subsection plan; the exact opening problem; the source strategy; the reader’s-route diagram or table if it earns its place.
+**Stage 1 plan.** The Introduction has eight subsections: the problem, the thesis, the method, scope and cutoff, sources and limits, language and terms, the reader’s route, and notes. The opening problem is a working script that has acquired users but not engineering discipline. The source strategy pairs documented practice and incident reports with a small set of durable books; the reader’s route is a short table, not a diagram.
 
 ---
 
 ## 4. Parts and Chapters
 
-Each entry below is a Stage 0 planning brief. It fixes the chapter’s question, claim, coverage, companion anchor, and word target. Stage 1 adds the planned sections, opening, feature box, debate, implications, worked example, action checklist, exercises, further-reading plan, visuals, tables, and bridge using the protocol in §4.7.
+Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, coverage, companion anchor, numbered sections, opening, feature box, debate, worked example, action checklist, visuals and tables, exercises, further reading, and connections, with a word target. The shared protocol is recorded in §4.7.
 
 ### 4.1 Part 1 — The Engineering Frame
 
@@ -195,6 +195,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **The engineering gap.** A program that works for its author versus a product that works for users. Stakeholders, constraints, and the lifecycle turn a program into an engineering object.
+2. **The sociotechnical system.** Code, people, process, and operations. The chapter introduces the running case: a small Python service with real users and an on-call rotation.
+3. **Value and constraints.** Functional and quality requirements; cost, time, and risk. Engineering is the art of making the tradeoff explicit.
+4. **Lifecycle models.** Waterfall, iterative, and continuous delivery as different ways of managing risk. The model is a risk-management choice, not a tribe.
+5. **The running case.** A script becomes a service. Identify the decisions, owners, and evidence at each transition.
+6. **The debate.** Is software engineering just programming with meetings? Positions: craft versus discipline. Lesson: responsibility for change and operation defines the discipline.
+
+**Opening.** A Python script that works on a laptop but fails for its first external user. Ask what changed and which decision was never made.
+
+**Feature box.** **The tradeoff.** A script-versus-service decision: what the team gains, what it takes on, and what it can defer.
+
+**Worked example.** A composite running case: a working script becomes a small service. The example maps users, constraints, lifecycle, and the first operational decision, and labels the case as constructed.
+
+**Action checklist.** Five actions: name the users; list the constraints; define the service boundary; choose the lifecycle; record the first risk.
+
+**Visuals and tables.** `ch01-figure-01` (Figure 1): the engineering feedback loop from requirement to operation. No table.
+
+**Exercises.** Map stakeholders; classify constraints; write a lifecycle plan; test the service’s first failure mode.
+
+**Further reading.** Brooks; McConnell; Sommerville; a site-reliability source for operations. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Opens the book; no previous unit.
+
+**Next-unit hand-off.** Chapter 2 asks how to discover what the service should actually do.
+
 #### Chapter 2 — Requirements and Discovery
 
 **File:** `body/01-part/02-chapter-2.md`
@@ -212,6 +241,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python/FastAPI example; Gherkin-style acceptance criteria.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Discovery, not collection.** Stakeholders, interviews, observation, and existing systems. A requirement is discovered through contact with the problem, not gathered from a form.
+2. **Framing the need.** Jobs, outcomes, user stories, and use cases. Avoid solution language; separate the need from the proposed feature.
+3. **Acceptance criteria.** Testable conditions, examples, edge cases, and Given/When/Then. The criterion is the bridge to testing.
+4. **Prioritization and conflict.** MoSCoW, cost of delay, Kano, and negotiation. Priorities are decisions under scarcity, not labels.
+5. **Recording uncertainty.** Assumptions, open questions, decision logs, and prototypes. A requirement with no recorded uncertainty is probably underspecified.
+6. **The debate.** Are user stories enough? Positions: stories versus specifications. Lesson: the artifact must support the decision it informs.
+
+**Opening.** A feature request that names a solution rather than a need. Ask what problem the requester is trying to solve and what evidence would settle it.
+
+**Feature box.** **The code.** Acceptance criteria turned into a `pytest` test. The box shows the ambiguity that survives until an example is written.
+
+**Worked example.** A feature request that names a solution is turned into a user story, three acceptance criteria, and an automated test. The example shows the ambiguity that remains until the criteria are written.
+
+**Action checklist.** Five actions: interview for the need; write the outcome; add acceptance criteria; resolve one conflict; record the open assumption.
+
+**Visuals and tables.** `ch02-figure-01` (Figure 2): from a stakeholder need to acceptance criteria and a test. Table 1: requirements artifacts and the questions they answer.
+
+**Exercises.** Role-play a stakeholder interview; write acceptance criteria; resolve a priority conflict; test a requirement.
+
+**Further reading.** Wiegers; Patton; Cohn; Evans on domain language. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 1 framed the engineering context; this chapter fills it with a real need.
+
+**Next-unit hand-off.** Chapter 3 plans the work that follows from the requirements.
 
 #### Chapter 3 — Planning and Estimation Under Uncertainty
 
@@ -231,6 +289,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Forecasts under uncertainty.** Estimates are ranges, not dates. The cone of uncertainty and base rates explain why early precision is a fiction.
+2. **Decomposition and sizing.** Work breakdown, story points versus time, and reference-class forecasting. The unit of estimation should match the decision.
+3. **Risk and dependencies.** Critical path, buffers, integration risk, and a risk register. Dependencies are where schedules fail.
+4. **Incremental delivery.** Slices, walking skeletons, and minimum viable products. The goal is learning, not a smaller waterfall.
+5. **Roadmaps and commitments.** Rolling-wave planning, re-planning triggers, and communicating uncertainty. A roadmap is a forecast with a communication plan.
+6. **The debate.** Are estimates harmful? Positions: commitments versus forecasts. Lesson: distinguish the estimate from the promise and make the difference visible.
+
+**Opening.** A project plan with one date and no uncertainty. Ask what the date hides and who pays for the hidden risk.
+
+**Feature box.** **The measure.** A Monte Carlo estimate from historical throughput. The box shows a range, a confidence level, and the assumptions behind both.
+
+**Worked example.** A small backlog estimated with a range and a Monte Carlo check. The example shows a single-date plan beside a range-based forecast and the re-plan trigger.
+
+**Action checklist.** Five actions: decompose the work; choose a sizing unit; estimate the range; identify the critical path; set a re-plan trigger.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Estimate a small backlog; build a Monte Carlo model; identify a critical path; write a risk and re-plan trigger.
+
+**Further reading.** McConnell; DeMarco and Lister; a flow/throughput text; a delivery-metrics source. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 2 produced the requirements; this chapter forecasts the work.
+
+**Next-unit hand-off.** Chapter 4 asks how the team will know whether the plan is working.
+
 #### Chapter 4 — Measurement and Evidence
 
 **File:** `body/01-part/04-chapter-4.md`
@@ -248,6 +335,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python for a small metric calculation and a reproducibility check; SQL for a delivery query.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Decision-first measurement.** What decision will the metric inform? What comparison is being made? What behavior might the metric change?
+2. **Delivery and flow metrics.** Lead time, cycle time, throughput, work in progress, and the DORA measures. Each has a definition and a failure mode.
+3. **Quality metrics.** Defects, change failure rate, recovery time, and countermetrics. A quality metric that rewards hiding defects is a design error.
+4. **Experiments and baselines.** A/B tests, before-and-after comparisons, confounders, and statistical caution. A dashboard is not an experiment.
+5. **Metrics that mislead.** Goodhart effects, vanity metrics, aggregation, and gaming. The chapter includes a dashboard that improves while customers complain.
+6. **The debate.** Should teams be measured by metrics? Positions: evidence versus surveillance. Lesson: measure for learning and decisions, not for judgment.
+
+**Opening.** A dashboard that improves while customer complaints rise. Ask what the metric measured and what it missed.
+
+**Feature box.** **The measure.** A lead-time distribution with a misleading average. The box shows the tail that the average hides.
+
+**Worked example.** A lead-time distribution for one team. The example shows an improving average while the tail worsens, and the decision the metric should inform.
+
+**Action checklist.** Five actions: name the decision; define the metric; collect a baseline; inspect the distribution; record the countermetric.
+
+**Visuals and tables.** No visual. Table 1: measurement frameworks, their decisions, and their failure modes.
+
+**Exercises.** Design a metric; analyze a dashboard; run a small experiment; test a metric for gaming.
+
+**Further reading.** Forsgren et al.; Humble and Farley; Deming; a statistical-process-control source. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 3 planned the work; this chapter supplies evidence about the plan.
+
+**Next-unit hand-off.** Part 2 asks how to shape the system the measurements describe.
 
 ### 4.2 Part 2 — Design and Architecture
 
@@ -283,6 +399,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Boundaries and change.** The cost of change is the real design objective. Information hiding and stable interfaces make change local.
+2. **Cohesion and coupling.** Types of cohesion and coupling; symptoms and measures. The chapter treats metrics as clues, not targets.
+3. **Dependency direction.** Acyclic dependencies, dependency inversion, and stable abstractions. Arrows reveal what a change will break.
+4. **Packages and modules in Python.** Packages, imports, `__all__`, protocols, and layering. Python’s flexibility makes discipline more important.
+5. **Refactoring to boundaries.** A tangled module split into two, with tests and a migration path. The refactor is planned in small, reversible steps.
+6. **The debate.** Is DRY always right? Positions: reuse versus duplication. Lesson: coupling is the cost of reuse, and duplication can be cheaper.
+
+**Opening.** A small change that requires edits in six files. Ask where the boundary failed and what a better interface would have hidden.
+
+**Feature box.** **The code.** A refactor from a god module to two modules with a protocol. The box shows the test that stays green during the change.
+
+**Worked example.** A tangled module split into two packages behind a protocol. The example keeps the tests green and shows the dependency arrow that changed.
+
+**Action checklist.** Five actions: map dependencies; identify the seam; define the interface; move one responsibility; rerun the tests.
+
+**Visuals and tables.** `ch05-figure-01` (Figure 3): a tangled dependency graph beside a refactored boundary. Table 1: coupling and cohesion symptoms.
+
+**Exercises.** Measure coupling; refactor a module; design an interface; test a boundary.
+
+**Further reading.** Parnas; Martin; Fowler; Evans. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Part 2 begins after the engineering frame; this chapter sets the smallest design boundary.
+
+**Next-unit hand-off.** Chapter 6 asks how those boundaries compose into an architecture.
+
 #### Chapter 6 — Architecture and Quality Attributes
 
 **File:** `body/02-part/02-chapter-6.md`
@@ -300,6 +445,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python service example; a diagram in C4 notation; no cloud-specific product endorsement.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Architecture as expensive decisions.** Boundaries, quality attributes, and constraints. The chapter defines architecture by the cost of change, not by the diagram.
+2. **Quality-attribute scenarios.** Stimulus, response, and measure. Availability, latency, security, and modifiability become testable when written as scenarios.
+3. **Styles and tradeoffs.** Layered, hexagonal, microservices, and the modular monolith. Each style buys one quality at the cost of another.
+4. **Documenting decisions.** Architecture decision records, C4 views, and fitness functions. A decision record preserves the context that a diagram loses.
+5. **Evaluating architecture.** Scenarios, prototypes, risk, and review. Evaluation is a search for the decision that will hurt most later.
+6. **The debate.** Monolith or microservices? Positions: deployment independence versus operational simplicity. Lesson: boundaries and team topology matter more than the label.
+
+**Opening.** A service split that doubles end-to-end latency. Ask which quality attribute was ignored and which boundary caused the extra hop.
+
+**Feature box.** **The tradeoff.** An ADR for a modular monolith. The box records the context, the decision, and the consequences that would trigger a revisit.
+
+**Worked example.** An ADR for a modular monolith with one quality-attribute scenario. The example records the context, decision, consequences, and the trigger for revisiting.
+
+**Action checklist.** Five actions: list the quality attributes; write one scenario; compare two styles; record the decision; define a fitness function.
+
+**Visuals and tables.** `ch06-figure-01` (Figure 4): a C4-style view of a small service and its external boundaries. Table 1: a quality-attribute scenario template.
+
+**Exercises.** Write quality scenarios; draft an ADR; evaluate a design; test a fitness function.
+
+**Further reading.** Bass, Clements, and Kazman; Richards and Ford; Newman; Evans. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 5 set module boundaries; this chapter composes them into a system.
+
+**Next-unit hand-off.** Chapter 7 asks how the system stores and changes its state.
 
 #### Chapter 7 — Data and State
 
@@ -319,6 +493,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Modeling state.** Entities, relationships, and invariants. Relational and document models answer different questions.
+2. **Schema evolution.** Migrations, backward compatibility, and expand/contract. A schema change is a deployment in disguise.
+3. **Transactions and isolation.** ACID, anomalies, and isolation levels. The level is a correctness decision, not a performance knob.
+4. **Consistency choices.** Strong versus eventual consistency, read models, and caching. The application must know which contract it has.
+5. **ORM limits.** SQLAlchemy, the unit of work, N+1 queries, and the point where SQL is clearer. The ORM is a tool, not the model.
+6. **The debate.** Normalize or denormalize? Positions: integrity versus read performance. Lesson: query patterns and invariants decide, and both can be tested.
+
+**Opening.** A migration that locks a production table. Ask what the schema change assumed about traffic and rollback.
+
+**Feature box.** **The code.** An expand/contract migration with a backfill and a cleanup step. The box shows each deployable state.
+
+**Worked example.** An expand/contract migration on a live schema. The example shows the old and new code both working during the backfill.
+
+**Action checklist.** Five actions: model the invariant; plan expand; backfill; switch reads; contract and remove.
+
+**Visuals and tables.** `ch07-figure-01` (Figure 5): a data model with its transaction and consistency boundaries. No table.
+
+**Exercises.** Design a schema; write a migration; test isolation behavior; optimize a query.
+
+**Further reading.** Kleppmann; Fowler; a database-systems text; the PostgreSQL documentation. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 6 set the architecture; this chapter designs its persistent state.
+
+**Next-unit hand-off.** Chapter 8 connects the data to other systems through APIs.
+
 #### Chapter 8 — APIs and Integration
 
 **File:** `body/02-part/04-chapter-8.md`
@@ -336,6 +539,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python/FastAPI; a TypeScript client; protobuf for the gRPC contrast.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Contracts.** Resources, operations, errors, and idempotency. An API is a promise to consumers who cannot see the implementation.
+2. **Protocols.** REST, gRPC, and events. Each fits a different interaction pattern and failure model.
+3. **Versioning.** Backward and forward compatibility, deprecation, and the limits of semantic versioning. A version is a communication tool.
+4. **Failure semantics.** Retries, timeouts, and idempotency keys. At-least-once delivery is the default; exactly-once is a design achievement.
+5. **Testing contracts.** Consumer-driven contracts, OpenAPI, schema validation, and fuzzing. The contract is tested from both sides.
+6. **The debate.** REST, gRPC, or events? Positions: simplicity, performance, and decoupling. Lesson: the interaction pattern decides, not fashion.
+
+**Opening.** A client retries a payment and charges the customer twice. Ask what the API promised and what the client assumed.
+
+**Feature box.** **The code.** An idempotent FastAPI endpoint with an idempotency key. The box shows the duplicate request and the stored response.
+
+**Worked example.** An idempotent payment endpoint. The example shows a duplicate request returning the stored response instead of charging twice.
+
+**Action checklist.** Five actions: define the contract; add an idempotency key; store the result; test a duplicate; document the failure semantics.
+
+**Visuals and tables.** `ch08-figure-01` (Figure 6): the lifecycle of an API contract from introduction to retirement. No table.
+
+**Exercises.** Design an API; write a contract test; evolve a schema; test retries and idempotency.
+
+**Further reading.** Richardson; the OpenAPI specification; gRPC documentation; Fowler on contracts. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 7 designed the data; this chapter exposes it safely.
+
+**Next-unit hand-off.** Part 3 builds and verifies the code inside these boundaries.
 
 ### 4.3 Part 3 — Construction and Verification
 
@@ -371,6 +603,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Readability as economics.** Naming, structure, and comments reduce the reader’s cost. The reader is the next engineer, not the compiler.
+2. **Small units and invariants.** Functions, classes, assertions, and explicit state. Small units make failure and change local.
+3. **Error handling.** Exceptions, result types, and boundaries. Fail fast at programming errors; recover only where the policy is known.
+4. **Pythonic idioms and tooling.** `ruff`, `black`, type hints, and consistency. Idioms are a shared vocabulary, not a personality.
+5. **Refactoring safely.** Characterization tests, small steps, and code smells. The chapter refactors a messy function without changing behavior.
+6. **The debate.** Is code style subjective? Positions: aesthetics versus economics. Lesson: style is a coordination tool, and coordination has a cost.
+
+**Opening.** A function with five responsibilities and no tests. Ask which change is safe and what evidence would make it safer.
+
+**Feature box.** **The code.** A messy function refactored in tested steps. The box shows the test added before the first change.
+
+**Worked example.** A messy function refactored in small steps with characterization tests. The example shows the first test added before the first change.
+
+**Action checklist.** Five actions: name the responsibilities; add a characterization test; extract one unit; rename for the reader; rerun the suite.
+
+**Visuals and tables.** `ch09-figure-01` (Figure 7): how code structure changes the cost of a future modification. No table.
+
+**Exercises.** Refactor a function; add tests; review a style decision; debug an error-handling bug.
+
+**Further reading.** Martin; Fowler; Kernighan and Plauger; the Python style guide. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Part 2 designed the boundaries; this chapter writes code that respects them.
+
+**Next-unit hand-off.** Chapter 10 asks how to test what the code does.
+
 #### Chapter 10 — Testing Strategy
 
 **File:** `body/03-part/02-chapter-10.md`
@@ -388,6 +649,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python `pytest`, `coverage`, and Hypothesis; a small property-based test.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Evidence, not proof.** What a test can establish; the oracle problem; the difference between a passing suite and correctness.
+2. **Test levels.** Unit, integration, contract, and end-to-end tests. Each level catches a different failure at a different cost.
+3. **Test design.** Equivalence classes, boundaries, property-based tests, fixtures, and doubles. A test is a designed experiment.
+4. **Coverage and mutation.** Line and branch coverage, mutation testing, and the gaps both leave. Coverage measures execution, not confidence.
+5. **Flaky tests and maintenance.** Determinism, time, concurrency, and quarantine. A flaky test destroys trust in the suite.
+6. **The debate.** Is the test pyramid obsolete? Positions: pyramid, trophy, and honeycomb. Lesson: optimize for feedback speed and the risk being covered.
+
+**Opening.** A suite with 90 percent coverage that misses a production bug. Ask what the coverage measured and what the missing test would have asserted.
+
+**Feature box.** **The code.** A property-based test with Hypothesis that finds a counterexample. The box shows the shrinking step and the minimal failing input.
+
+**Worked example.** A test portfolio for one endpoint: unit, contract, and end-to-end tests. The example shows the failure each level catches and the cost it adds.
+
+**Action checklist.** Five actions: list the risks; choose the levels; write one test per level; add a property; remove a redundant test.
+
+**Visuals and tables.** `ch10-figure-01` (Figure 8): a test portfolio balancing feedback speed and confidence. No table.
+
+**Exercises.** Write tests at each level; design properties; run mutation testing; repair a flaky test.
+
+**Further reading.** Beck; Meszaros; Osherove; the Hypothesis documentation. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 9 made the code changeable; this chapter supplies evidence that it works.
+
+**Next-unit hand-off.** Chapter 11 asks what tools and reviewers can catch before the tests run.
 
 #### Chapter 11 — Static Assurance and Review
 
@@ -407,6 +697,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Approximations.** Static analysis, types, and linting are approximations. Soundness, completeness, false positives, and false negatives are the vocabulary.
+2. **Type checking in Python.** `mypy` and `pyright`, gradual typing, stubs, and `Any` as an escape hatch. The checker’s configuration is part of the guarantee.
+3. **Linting and review.** `ruff` rules, review focus, and automation versus judgment. A review checklist should name the defects it targets.
+4. **Dependency and security analysis.** Software composition analysis, SBOMs, and vulnerability scanning. A clean scan is not a security proof.
+5. **Mutation and formal tools.** Mutation testing, lightweight formal methods, and when the cost is justified.
+6. **The debate.** Should review be automated? Positions: tools versus humans. Lesson: each catches a different class of defect, and neither replaces the other.
+
+**Opening.** A production bug that a type checker could have caught. Ask why it did not and whether the annotation or the configuration was at fault.
+
+**Feature box.** **The code.** A `mypy` error and the runtime failure it would have prevented. The box shows the exact configuration that catches it.
+
+**Worked example.** A Python package with `mypy` and `ruff` configured. The example shows a type error caught before runtime and a review comment that automation cannot make.
+
+**Action checklist.** Five actions: add types; configure the checker; fix one error; run the linter; review the diff.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Add types to a module; configure `ruff`; review a diff; run a mutation test.
+
+**Further reading.** The `mypy` and `ruff` documentation; OWASP; a code-review study. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 10 tested behavior; this chapter catches defects without running the system.
+
+**Next-unit hand-off.** Chapter 12 asks how to diagnose the defects that still escape.
+
 #### Chapter 12 — Debugging and Diagnosis
 
 **File:** `body/03-part/04-chapter-12.md`
@@ -424,6 +743,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python `pdb`, `py-spy`, and `logging`; a shell example for process inspection.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Scientific debugging.** Observe, hypothesize, experiment, and conclude. Guess-and-check is replaced by a loop that produces evidence.
+2. **Reproduction.** Minimal cases, environment capture, determinism, and input recording. A bug that cannot be reproduced is a bug that cannot be fixed confidently.
+3. **Bisection and instrumentation.** `git bisect`, logging, debuggers, and profilers. The tool follows the hypothesis.
+4. **Distributed diagnosis.** Logs, traces, correlation IDs, and service boundaries. The failure may be in the interaction, not the code.
+5. **Postmortems.** Timeline, causes, contributing factors, and action items. The review is about the system, not the person.
+6. **The debate.** Is debugging a skill or a process? Positions: intuition versus method. Lesson: process makes skill reproducible and teachable.
+
+**Opening.** A bug that appears only in production under load. Ask what evidence is missing and what reproduction would need to capture.
+
+**Feature box.** **The code.** A minimal reproduction and a `git bisect` run. The box shows the commit that introduced the defect and the test that now guards it.
+
+**Worked example.** A production-only bug reproduced with a minimal case and bisected to a commit. The example shows the evidence captured before the fix.
+
+**Action checklist.** Five actions: capture the environment; minimize the input; bisect the history; instrument the boundary; write the regression test.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Reproduce a bug; bisect a history; add instrumentation; write a postmortem.
+
+**Further reading.** Zeller; Agans; Spinellis; a site-reliability text. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 11 caught static defects; this chapter diagnoses the dynamic ones.
+
+**Next-unit hand-off.** Part 4 asks how to keep the system reliable, fast, secure, and responsible.
 
 ### 4.4 Part 4 — Reliability, Security, and Performance
 
@@ -459,6 +807,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Failure modes.** Crash, timeout, slowness, partial failure, and Byzantine behavior. Each needs a different response.
+2. **Timeouts and retries.** Budgets, backoff, jitter, and retry storms. Retries multiply load and must be bounded.
+3. **Circuit breakers and bulkheads.** Isolation, load shedding, and degradation. The goal is to contain failure, not to hide it.
+4. **Testing failure.** Fault injection, chaos experiments, and game days. The blast radius is part of the test design.
+5. **Recovery.** Fallbacks, queues, reconciliation, and graceful degradation. Recovery is a user-visible behavior.
+6. **The debate.** Should systems fail fast or degrade? Positions: predictability versus partial service. Lesson: choose the user-visible behavior before choosing the pattern.
+
+**Opening.** A retry loop that turns a slow dependency into an outage. Ask what the timeout budget was and who owned it.
+
+**Feature box.** **The code.** A retry with backoff and jitter, plus a test that simulates failure. The box shows the load multiplier and the budget.
+
+**Worked example.** A failing dependency protected by a timeout, a bounded retry, and a circuit breaker. The example shows the load multiplier and the user-visible degradation.
+
+**Action checklist.** Five actions: set a timeout budget; bound retries; add jitter; add a breaker; test the fallback.
+
+**Visuals and tables.** `ch13-figure-01` (Figure 9): failure-response patterns along a request path. Table 1: failure patterns, their costs, and their failure modes.
+
+**Exercises.** Add timeouts; design a circuit breaker; inject a fault; test recovery.
+
+**Further reading.** Nygard; a site-reliability text; Kleppmann; a cloud reliability framework. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Part 3 built and tested the code; this chapter designs for its failure.
+
+**Next-unit hand-off.** Chapter 14 asks how to make the system fast enough without making it fragile.
+
 #### Chapter 14 — Performance Engineering
 
 **File:** `body/04-part/02-chapter-14.md`
@@ -476,6 +853,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python `cProfile`, `py-spy`, and `pytest-benchmark`; SQL query plans; a C extension only if the measurement justifies it.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Workload and budget.** Latency and throughput; percentiles; service-level objectives; the workload model. “Fast” is meaningless without a target.
+2. **Profiling.** CPU, memory, and I/O; sampling versus instrumentation; flame graphs. Profile before optimizing.
+3. **Benchmarking.** Repetitions, variance, environment, and micro versus macro workloads. A benchmark is an experiment with a validity claim.
+4. **Optimization.** Caching, batching, indexing, and concurrency. Every optimization trades one resource for another.
+5. **Capacity.** Queues, utilization, scaling, and cost per request. Capacity planning is applied queueing theory.
+6. **The debate.** Optimize early or late? Positions: design for performance versus measure first. Lesson: measure against a budget, and let the budget decide when.
+
+**Opening.** An endpoint that is fast on average but slow for the 99th percentile. Ask which metric matters and which user experiences the tail.
+
+**Feature box.** **The measure.** A profile of a Python endpoint and the one change that matters. The box shows the before-and-after distribution, not only the mean.
+
+**Worked example.** A slow Python endpoint profiled and optimized against a latency budget. The example shows the tail before and after the change.
+
+**Action checklist.** Five actions: define the workload; set a budget; profile; change one bottleneck; re-measure the tail.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Profile an endpoint; design a benchmark; optimize a query; test a capacity model.
+
+**Further reading.** Gregg; Kleppmann; a site-reliability text; a queueing-theory primer. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 13 kept failure contained; this chapter keeps performance within budget.
+
+**Next-unit hand-off.** Chapter 15 asks how to keep the system secure under realistic threats.
 
 #### Chapter 15 — Security Engineering
 
@@ -495,6 +901,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Threat modeling.** Assets, adversaries, trust boundaries, and STRIDE. A control without a threat is security theater.
+2. **Authentication and authorization.** Sessions, OAuth/OIDC, RBAC, and ABAC. Least privilege is a design principle, not a setting.
+3. **Secrets and configuration.** Vaults, rotation, environment variables, and the rule against secrets in git. The chapter includes a leaked-key incident.
+4. **Input and output.** Injection, XSS, SSRF, and deserialization. Validation and encoding are different defenses.
+5. **Dependencies and supply chain.** SBOMs, pinning, provenance, and vulnerability response. A dependency is code you did not write but still ship.
+6. **The debate.** Is security a feature or a property? Positions: user-visible control versus system-wide property. Lesson: start with the threat model.
+
+**Opening.** A service that trusts an internal header and is exposed through a proxy. Ask where the trust boundary actually is.
+
+**Feature box.** **The code.** A threat model for a FastAPI endpoint, with controls mapped to threats. The box shows one control that does not address the stated threat.
+
+**Worked example.** A threat model for a FastAPI service. The example maps assets, entry points, threats, and controls, and shows one control that does not address its stated threat.
+
+**Action checklist.** Five actions: list assets; draw boundaries; name adversaries; map threats; test one control.
+
+**Visuals and tables.** `ch15-figure-01` (Figure 10): a threat-model boundary diagram for a web service. Table 1: a threat-model worksheet.
+
+**Exercises.** Threat model a feature; test authorization; scan dependencies; fix an injection.
+
+**Further reading.** OWASP ASVS; Shostack; the NIST SSDF; Anderson. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 14 tuned performance; this chapter constrains it with security.
+
+**Next-unit hand-off.** Chapter 16 asks what obligations accompany the data and decisions the system handles.
+
 #### Chapter 16 — Privacy, Safety, and Responsible Software
 
 **File:** `body/04-part/04-chapter-16.md`
@@ -512,6 +947,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python for a data-minimization check; HTML/ARIA examples for accessibility.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Data lifecycle.** Collection, purpose, retention, and deletion. Data minimization is an engineering requirement, not a policy slogan.
+2. **Privacy engineering.** Consent, anonymization, access control, and the basics of GDPR and CCPA. The chapter gives jurisdiction and year.
+3. **Accessibility.** WCAG, semantic HTML, keyboard access, and screen-reader testing. Accessibility is a quality attribute with legal force.
+4. **AI and automated decisions.** Disclosure, evaluation, human oversight, and risk. The model is part of a sociotechnical system.
+5. **Safety and fairness.** Harms, affected groups, red lines, and incident response. The chapter uses a documented case, not a hypothetical.
+6. **The debate.** Is ethics outside engineering? Positions: separate values versus engineering requirements. Lesson: obligations become requirements, tests, and release gates.
+
+**Opening.** A feature that logs user data “for debugging” and never deletes it. Ask which obligation was missed and who owns the fix.
+
+**Feature box.** **The measure.** A data-flow review for a feature. The box follows one field from collection to deletion and marks the gaps.
+
+**Worked example.** A data-flow and accessibility review for one feature. The example follows a field from collection to deletion and checks the keyboard path.
+
+**Action checklist.** Five actions: map the data; minimize collection; check retention; test keyboard access; record the residual risk.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Map a data flow; run an accessibility check; assess an AI feature; test deletion.
+
+**Further reading.** GDPR; WCAG; the NIST AI Risk Management Framework; a responsible-software text. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 15 secured the system; this chapter broadens responsibility to privacy, access, and safety.
+
+**Next-unit hand-off.** Part 5 asks how to deliver and operate the system without losing these qualities.
 
 ### 4.5 Part 5 — Delivery and Operations
 
@@ -547,6 +1011,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Reproducibility.** Inputs, environments, lockfiles, and deterministic builds. A build is reproducible when another machine can recreate it.
+2. **Python packaging.** `pyproject.toml`, `uv` and `pip`, wheels, virtual environments, and dependency groups. The chapter packages the running example.
+3. **Containers.** Images, layers, reproducibility, and size. Containers isolate inputs; they do not guarantee reproducibility by themselves.
+4. **Provenance.** SBOMs, signing, checksums, and supply-chain levels. Provenance answers “what exactly is in this artifact?”
+5. **Build failures.** Cache, platform, native dependencies, and debugging. The failure is often an unstated input.
+6. **The debate.** Are containers always the answer? Positions: isolation versus portability and complexity. Lesson: isolate inputs, not just processes.
+
+**Opening.** A build that works locally but fails in CI. Ask which input differed and why the local environment hid it.
+
+**Feature box.** **The code.** A `pyproject.toml` and a locked build. The box shows the dependency that changed between the two environments.
+
+**Worked example.** A Python project packaged with a lockfile and a container. The example reproduces the build on a second machine and identifies the unstated input.
+
+**Action checklist.** Five actions: declare dependencies; lock them; build an image; record provenance; rebuild from clean.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Pin dependencies; build a wheel; write a Dockerfile; test reproducibility.
+
+**Further reading.** The Python Packaging User Guide; a reproducible-build source; the SLSA specification; container documentation. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Part 4 set the quality bar; this chapter makes the artifact reproducible.
+
+**Next-unit hand-off.** Chapter 18 turns the build into a delivery pipeline.
+
 #### Chapter 18 — Continuous Integration and Delivery
 
 **File:** `body/05-part/02-chapter-18.md`
@@ -564,6 +1057,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python project with GitHub Actions; YAML pipeline; a feature-flag example.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Feedback loops.** Commit-to-deploy time, batch size, and pipeline stages. The pipeline is an economic system for evidence.
+2. **Gates.** Tests, types, security, and review. Each gate buys evidence at a cost in latency.
+3. **Trunk-based development.** Short-lived branches, merge queues, and feature flags. Small batches reduce integration risk.
+4. **Progressive delivery.** Canary, blue-green, and feature flags. The rollout is part of the test.
+5. **Pipeline security.** Secrets, permissions, and supply-chain attacks. The pipeline is production infrastructure.
+6. **The debate.** How much should CI gate? Positions: fast merge versus exhaustive gates. Lesson: optimize for learning speed and the risk being controlled.
+
+**Opening.** A pipeline that takes 90 minutes and is routinely bypassed. Ask which gate earned its cost and which was ritual.
+
+**Feature box.** **The code.** A GitHub Actions workflow with a test matrix and a deploy gate. The box shows the failure that stops the pipeline.
+
+**Worked example.** A CI/CD pipeline with a test matrix, a quality gate, and a rollback path. The example shows the failure that stops the pipeline and the gate that earns its latency.
+
+**Action checklist.** Five actions: define the gates; measure pipeline time; add a deploy gate; test rollback; remove a ritual gate.
+
+**Visuals and tables.** `ch18-figure-01` (Figure 11): a CI/CD pipeline with quality gates and rollback. Table 1: CI/CD gates, evidence, and latency cost.
+
+**Exercises.** Design a pipeline; add a gate; test rollback; secure secrets.
+
+**Further reading.** Humble and Farley; Forsgren et al.; GitHub Actions documentation; the SLSA specification. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 17 made the artifact reproducible; this chapter automates the path to production.
+
+**Next-unit hand-off.** Chapter 19 asks how to run the artifact on real infrastructure.
 
 #### Chapter 19 — Deployment and Infrastructure
 
@@ -583,6 +1105,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Environments.** Development, staging, and production; parity; configuration; secrets. An environment is a set of assumptions, not a server name.
+2. **Infrastructure as code.** Terraform or Pulumi; state; review; drift. Infrastructure changes are code changes and need the same gates.
+3. **Deployment strategies.** Recreate, rolling, blue-green, and canary. Each trades speed, cost, and rollback complexity.
+4. **Database changes.** Expand/contract, backfills, and rollback limits. A database migration is the hardest part of many deployments.
+5. **Operational readiness.** Runbooks, capacity, on-call, and a launch checklist. Readiness is evidence, not optimism.
+6. **The debate.** Should developers own production? Positions: “you build it, you run it” versus platform teams. Lesson: accountability and support must match.
+
+**Opening.** A deployment that succeeds but breaks a database migration. Ask what the rollback plan covered and what it did not.
+
+**Feature box.** **The code.** An infrastructure plan and a migration plan. The box shows the sequence that keeps both old and new code working.
+
+**Worked example.** A deployment plan with an expand/contract migration and a rollback limit. The example shows the sequence that keeps old and new code working.
+
+**Action checklist.** Five actions: write the IaC change; plan the migration; test rollback; write the readiness checklist; name the owner.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Write infrastructure as code; plan a migration; test rollback; write a readiness checklist.
+
+**Further reading.** Humble and Farley; a site-reliability text; Terraform documentation; a database text. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 18 delivered the artifact; this chapter places it in an environment.
+
+**Next-unit hand-off.** Chapter 20 asks how to see what the running system is doing.
+
 #### Chapter 20 — Observability and Incident Response
 
 **File:** `body/05-part/04-chapter-20.md`
@@ -600,6 +1151,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Python with OpenTelemetry; Prometheus query examples; a postmortem template.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Signals.** Logs, metrics, and traces; structured events; correlation. Each signal answers a different question.
+2. **SLOs and alerting.** Service-level indicators, objectives, error budgets, and burn rates. An alert should be actionable.
+3. **Instrumentation.** OpenTelemetry, spans, cardinality, and privacy. Instrumentation is part of the design.
+4. **Incident response.** Roles, communication, mitigation before cause, and timelines. The first job is to reduce harm.
+5. **Postmortems.** Blameless review, contributing factors, and action tracking. The output is a changed system.
+6. **The debate.** Is observability just monitoring? Positions: known questions versus unknown questions. Lesson: design for questions you have not asked yet.
+
+**Opening.** An outage detected by customers before the dashboards. Ask which signal was missing and why the alert did not fire.
+
+**Feature box.** **The code.** A trace through two services and an SLO burn-rate alert. The box connects one slow span to the user-visible symptom.
+
+**Worked example.** A trace through two services and an SLO burn-rate alert. The example connects one slow span to the user-visible symptom.
+
+**Action checklist.** Five actions: define the SLI; set the SLO; instrument the path; write the alert; run an incident drill.
+
+**Visuals and tables.** `ch20-figure-01` (Figure 12): an incident timeline from detection to recovery and review. No table.
+
+**Exercises.** Instrument a service; define SLOs; run an incident drill; write a postmortem.
+
+**Further reading.** A site-reliability text; Majors et al.; OpenTelemetry documentation; Allspaw. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 19 deployed the system; this chapter makes its behavior visible.
+
+**Next-unit hand-off.** Part 6 asks how to keep the system and the team healthy over years.
 
 ### 4.6 Part 6 — Evolution and Professional Practice
 
@@ -635,6 +1215,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **The maintenance economy.** Most cost arrives after launch. Corrective, adaptive, perfective, and preventive maintenance are different jobs.
+2. **Understanding legacy code.** Characterization tests, seams, and dependency breaking. The first task is to make behavior visible.
+3. **Refactoring and the strangler fig.** Incremental replacement, routing, and dual writes. A rewrite is a risk, not a reset.
+4. **Deprecation and migration.** Versions, communication, removal, and data migration. Deprecation is a product decision with a schedule.
+5. **Technical debt.** Visibility, interest, repayment, and the point at which debt becomes a blocker. The metaphor is useful only when it changes a decision.
+6. **The debate.** Rewrite or refactor? Positions: clean slate versus preserved behavior. Lesson: preserve behavior and reduce risk in slices.
+
+**Opening.** A legacy module with no tests and a critical bug. Ask where to start and what evidence would make the first change safe.
+
+**Feature box.** **The code.** Characterization tests around a legacy function, then a refactor. The box shows the behavior that was preserved.
+
+**Worked example.** A legacy module wrapped in characterization tests and migrated behind a strangler fig. The example shows the behavior preserved at each step.
+
+**Action checklist.** Five actions: capture behavior; find seams; route one path; migrate data; remove the old path.
+
+**Visuals and tables.** `ch21-figure-01` (Figure 13): a strangler-fig migration from a legacy system to a new service. No table.
+
+**Exercises.** Add characterization tests; identify seams; plan a strangler fig; measure debt.
+
+**Further reading.** Feathers; Fowler; Tornhill; a site-reliability text. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Part 5 operated the system; this chapter changes it without stopping it.
+
+**Next-unit hand-off.** Chapter 22 asks how to preserve the knowledge the system depends on.
+
 #### Chapter 22 — Documentation and Knowledge
 
 **File:** `body/06-part/02-chapter-22.md`
@@ -652,6 +1261,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 **Python and other languages:** Markdown, MkDocs or Sphinx, and a docs-as-code pipeline.
 
 **Word target:** 9,000.
+
+**Stage 1 plan.**
+
+1. **Documentation as a system.** Audience, purpose, and freshness. Documentation that is not maintained is a liability with good formatting.
+2. **Decision records.** ADRs; context, decision, consequences, and supersession. The record explains why, not only what.
+3. **Operational documentation.** Runbooks, dashboards, alerts, and tested procedures. A runbook is code for a human under stress.
+4. **API and onboarding documentation.** Reference versus tutorial; examples; documentation tests. The reader’s task decides the form.
+5. **Knowledge transfer.** Bus factor, pairing, ownership, and diagrams. Documentation is one part of a larger knowledge system.
+6. **The debate.** Is documentation a tax? Positions: writing versus building. Lesson: undocumented decisions are liabilities, and docs-as-code makes them testable.
+
+**Opening.** A runbook that fails during an incident because it is stale. Ask how freshness is tested and who owns the update.
+
+**Feature box.** **The code.** An ADR and a docs-as-code check. The box shows a broken link or stale command caught by CI.
+
+**Worked example.** An ADR and a tested runbook for the running service. The example shows a stale command caught by a docs check.
+
+**Action checklist.** Five actions: name the audience; write the decision; test the runbook; link the code; set a review date.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Write an ADR; test a runbook; create an onboarding path; review documentation.
+
+**Further reading.** Nygard; Procida; Google’s developer-documentation guide; Evans. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 21 changed the system; this chapter preserves the knowledge needed to change it again.
+
+**Next-unit hand-off.** Chapter 23 asks how teams and processes shape the system.
 
 #### Chapter 23 — Teams, Process, and Organization
 
@@ -671,6 +1309,35 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
+**Stage 1 plan.**
+
+1. **Conway’s law.** Architecture mirrors communication. The inverse Conway maneuver uses team design as an architectural tool.
+2. **Team topologies.** Stream-aligned, platform, enabling, and complicated-subsystem teams; interaction modes. The topology is a hypothesis about coordination cost.
+3. **Flow and process.** Agile and Lean, Kanban, work-in-progress limits, and batch size. Process is a control system for flow.
+4. **Communication.** Code review, pairing, RFCs, and decision rights. Synchronous and asynchronous communication solve different problems.
+5. **Scaling.** Team size, cognitive load, ownership, and platform teams. Scaling is about reducing coordination, not adding meetings.
+6. **The debate.** Is process the problem or the solution? Positions: discipline versus bureaucracy. Lesson: process should reduce coordination cost, and be removed when it does not.
+
+**Opening.** Two teams that deploy independently but share a database. Ask what architecture their communication produced and what it now prevents.
+
+**Feature box.** **The tradeoff.** A team-interaction design for a shared service. The box shows the communication path the design creates.
+
+**Worked example.** A team-interaction design for a shared service. The example shows the communication path the design creates and the architecture it encourages.
+
+**Action checklist.** Five actions: map communication; choose interaction modes; reduce a dependency; set ownership; review the topology.
+
+**Visuals and tables.** `ch23-figure-01` (Figure 14): team interaction modes and the communication paths they create. No table.
+
+**Exercises.** Map communication paths; design a team topology; analyze a process; run a retrospective.
+
+**Further reading.** Conway; Skelton and Pais; Forsgren et al.; Reinertsen. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 22 preserved knowledge; this chapter organizes the people who use it.
+
+**Next-unit hand-off.** Chapter 24 asks what professional judgment requires of the individual engineer.
+
 #### Chapter 24 — The Professional Engineer
 
 **File:** `body/06-part/04-chapter-24.md`
@@ -689,9 +1356,38 @@ Each entry below is a Stage 0 planning brief. It fixes the chapter’s question,
 
 **Word target:** 9,000.
 
-### 4.7 Stage 1 chapter-entry protocol
+**Stage 1 plan.**
 
-Stage 1 turns each brief above into a complete chapter entry. Keep the fields already present and add the following, in this order:
+1. **Judgment under uncertainty.** Decisions without complete information; reversibility; ethics. The chapter distinguishes a gamble from a managed risk.
+2. **Responsibility.** Safety, privacy, accessibility, and honesty. Escalation is a professional skill, not a failure.
+3. **Licensing and law.** Professional bodies, liability, and open-source licenses. The chapter gives engineering context, not legal advice.
+4. **Mentorship and learning.** Feedback, deliberate practice, teaching, and career paths. Knowledge transfer is part of professional practice.
+5. **AI assistance.** Disclosure, verification, ownership, and limits. A generated suggestion is a draft, not evidence.
+6. **The debate.** Is software engineering a profession? Positions: licensing versus craft. Lesson: responsibility is the common ground, and it can be practiced before it is certified.
+
+**Opening.** A deadline pressure to ship without a security review. Ask what a professional does, what evidence they record, and who is told.
+
+**Feature box.** **The tradeoff.** A decision record for an ethical and technical tradeoff. The box shows the options, the stakeholders, and the consequence of each choice.
+
+**Worked example.** A decision record for an ethical and technical tradeoff under deadline pressure. The example lists options, stakeholders, and consequences.
+
+**Action checklist.** Five actions: name the stakeholders; list the options; state the harm; record the decision; set the review trigger.
+
+**Visuals and tables.** No visual. No table.
+
+**Exercises.** Write a responsibility checklist; review a license; plan a mentorship relationship; analyze a documented case.
+
+**Further reading.** The ACM Code of Ethics; the Software Engineering Code of Ethics; Spinellis; a professionalism case collection. Select exact editions in Stage 3.
+
+**Required modules.** Full computing genre set from §9.3 plus the practical worked example and action checklist: title, opening, framing, roadmap, numbered sections, feature box, debate, implications, summary, exercises, answer key, further reading, closing note and bridge, notes. No omission.
+
+**Backward connection.** Chapter 23 organized the team; this chapter closes with the individual’s responsibility.
+
+**Next-unit hand-off.** Closes the book; the companion volume supplies the theory behind the practice.
+
+### 4.7 Stage 1 chapter-entry standard
+
+Every chapter entry above implements this standard. A later revision must keep the fields and record the reason for any omission:
 
 1. **Planned sections.** Four to seven numbered sections, each with a claim and the evidence or worked example it will use.
 2. **Opening.** A concrete reader problem, documented case, or tested result that makes the question urgent; label a composite if one is used.
@@ -856,39 +1552,45 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 
 ## 6. Tables and Data
 
-The table program is provisional. Stage 1 assigns display numbers, captions, and owners; Stage 5 creates a `data/<owner>/` record for any table that presents measured values. A table that summarizes the book’s own methods still needs a caption and a source line, but it does not need an external dataset.
+These are the display tables planned for the book. Every table has an owner, a claim, and a source line. None uses an external dataset at Stage 1; the entries summarize methods, templates, or versioned practice. If a table later presents survey results, incident data, or benchmark measurements, it must gain a `data/<owner>/` record and be rebuilt from verified cells before drafting.
 
-| Candidate table | Owner | Claim | Data dependency |
-|---|---|---|---|
-| **Requirements artifacts** | Ch. 2 | Different requirement artifacts answer different questions. | None; summary of the chapter. |
-| **Measurement frameworks** | Ch. 4 | A metric is useful only when tied to a decision. | None; summary; external series would need a data record. |
-| **Coupling and cohesion** | Ch. 5 | Boundary quality can be assessed by stated symptoms. | None; summary of the chapter. |
-| **Quality-attribute scenarios** | Ch. 6 | Architecture tradeoffs become testable when expressed as scenarios. | None; summary of the chapter. |
-| **Failure patterns** | Ch. 13 | Each failure response has a cost and a failure mode. | None; summary of the chapter. |
-| **Threat-model worksheet** | Ch. 15 | A threat model organizes assets, adversaries, and controls. | None; template. |
-| **CI/CD gates** | Ch. 18 | Each gate buys evidence at a cost in latency. | None; summary of the chapter. |
-| **Toolchain matrix** | Appendix D | The book’s examples share a reproducible tool set. | None; version table with source lines. |
+| Table | Owner | Claim | Caption and source | Data record | Status |
+|---|---|---|---|---|---|
+| **Ch. 2, Table 1** | Ch. 2, §2–§5 | Different requirement artifacts answer different questions. | “Table 1. Requirements artifacts and the questions they answer.” Source: the chapter’s comparison and the cited requirements text. | None; no external dataset. | `planned` |
+| **Ch. 4, Table 1** | Ch. 4, §2–§5 | A metric is useful only when tied to a decision and a comparison. | “Table 1. Measurement frameworks, decisions, and failure modes.” Source: the chapter’s comparison and the cited delivery and measurement sources. | None; no external dataset. | `planned` |
+| **Ch. 5, Table 1** | Ch. 5, §2 | Boundary quality can be assessed by stated symptoms of coupling and cohesion. | “Table 1. Symptoms of weak and strong module boundaries.” Source: the chapter’s synthesis and the cited design literature. | None; no external dataset. | `planned` |
+| **Ch. 6, Table 1** | Ch. 6, §2 | Architecture tradeoffs become testable when expressed as quality-attribute scenarios. | “Table 1. A quality-attribute scenario template.” Source: the chapter’s template and the cited architecture text. | None; no external dataset. | `planned` |
+| **Ch. 13, Table 1** | Ch. 13, §2–§5 | Each failure response has a cost and a failure mode. | “Table 1. Failure patterns, costs, and failure modes.” Source: the chapter’s comparison and the cited reliability sources. | None; no external dataset. | `planned` |
+| **Ch. 15, Table 1** | Ch. 15, §1 | A threat model organizes assets, adversaries, boundaries, and controls. | “Table 1. A threat-model worksheet.” Source: the chapter’s template and the OWASP/STRIDE sources. | None; no external dataset. | `planned` |
+| **Ch. 18, Table 1** | Ch. 18, §2 | Each CI/CD gate buys evidence at a cost in latency. | “Table 1. CI/CD gates, evidence, and latency cost.” Source: the chapter’s comparison and the cited delivery sources. | None; no external dataset. | `planned` |
+| **App. D, Table 1** | Appendix D | The book’s examples share a reproducible tool set. | “Table 1. Toolchain matrix: tool, version, purpose, and chapter.” Source: the versions recorded during testing. | None; version table with source lines. | `planned` |
 
-No external dataset is planned at Stage 0. If a chapter needs a table of survey results, incident data, or benchmark measurements, it must have a data record, a verified source, and a caption with a source line before the table is drafted.
+**Data register.** No `data/<owner>/` record is required at Stage 1. The tables are method summaries and templates, not measured series. If a chapter adds survey results, incident data, benchmark measurements, or a versioned comparison with external values, it must create the matching `data/<owner>/` directory in Stage 5, verify every cell, and add the table to this register before the manuscript table is drafted.
 
 ---
 
 ## 7. Visuals
 
-No interior visual is registered or promised at Stage 0. [`visuals.md`](visuals.md) contains the empty register and the production rules.
+The book registers **14 figures**, all original diagrams planned for the chapters. They are grayscale-safe, reflowable, and designed to remain legible at 3.5 inches. Every row in the table below has a matching row in [`visuals.md`](visuals.md), which carries the approved caption, alt text, rights basis, asset path, and production blocker. No figure is a photograph, a screenshot, or an AI-generated evidence image.
 
-**Candidate figures for Stage 1** (not promises):
+| Visual | Display | Owner | Title | Claim | Asset | Status |
+|---|---|---|---|---|---|---|
+| `ch01-figure-01` | Figure 1 | Ch. 1, §2 | The engineering feedback loop | Software engineering is a loop from requirement to operation and back. | `images/figures/figure-01.png` | `planned` |
+| `ch02-figure-01` | Figure 2 | Ch. 2, §3 | From need to acceptance criteria | A requirement becomes testable when its acceptance criteria are explicit. | `images/figures/figure-02.png` | `planned` |
+| `ch05-figure-01` | Figure 3 | Ch. 5, §2–§3 | A tangled graph and a refactored boundary | Dependency direction determines the cost of change. | `images/figures/figure-03.png` | `planned` |
+| `ch06-figure-01` | Figure 4 | Ch. 6, §1 | A C4-style boundary view | Architecture is the set of boundaries that are expensive to change. | `images/figures/figure-04.png` | `planned` |
+| `ch07-figure-01` | Figure 5 | Ch. 7, §3–§4 | Data and transaction boundaries | Schema and transaction boundaries determine what state changes can be atomic. | `images/figures/figure-05.png` | `planned` |
+| `ch08-figure-01` | Figure 6 | Ch. 8, §3 | The API lifecycle | An API contract has a lifecycle that must be designed, not discovered. | `images/figures/figure-06.png` | `planned` |
+| `ch09-figure-01` | Figure 7 | Ch. 9, §1–§2 | The cost of a future change | Readability and small units reduce the cost of future change. | `images/figures/figure-07.png` | `planned` |
+| `ch10-figure-01` | Figure 8 | Ch. 10, §2 | A test portfolio | Different test levels catch different failures at different costs. | `images/figures/figure-08.png` | `planned` |
+| `ch13-figure-01` | Figure 9 | Ch. 13, §2–§3 | Failure-response patterns | Timeouts, retries, circuit breakers, and bulkheads address different failure modes. | `images/figures/figure-09.png` | `planned` |
+| `ch15-figure-01` | Figure 10 | Ch. 15, §1 | A threat-model boundary | A threat model names assets, adversaries, boundaries, and controls. | `images/figures/figure-10.png` | `planned` |
+| `ch18-figure-01` | Figure 11 | Ch. 18, §2–§4 | The delivery pipeline | Each CI/CD gate buys evidence at a cost in latency. | `images/figures/figure-11.png` | `planned` |
+| `ch20-figure-01` | Figure 12 | Ch. 20, §1–§4 | The incident timeline | Detection, mitigation, and recovery are distinct phases with different evidence. | `images/figures/figure-12.png` | `planned` |
+| `ch21-figure-01` | Figure 13 | Ch. 21, §3 | A strangler-fig migration | Incremental replacement reduces the risk of a legacy migration. | `images/figures/figure-13.png` | `planned` |
+| `ch23-figure-01` | Figure 14 | Ch. 23, §2–§4 | Team interaction modes | Team boundaries shape communication paths and therefore architecture. | `images/figures/figure-14.png` | `planned` |
 
-- The engineering feedback loop from requirement to operation (Ch. 1).
-- A requirements-to-acceptance-criteria trace (Ch. 2).
-- A module and dependency diagram (Ch. 5).
-- A C4-style architecture boundary diagram (Ch. 6).
-- A deployment pipeline with gates and rollback (Ch. 18).
-- An incident timeline with detection, mitigation, and recovery (Ch. 20).
-- A threat-model boundary diagram (Ch. 15).
-- A team-interaction and Conway’s-law diagram (Ch. 23).
-
-Each candidate must pass the six-question test in [`docs/visuals.md`](docs/visuals.md) before it is promised. The visual program is deliberately small: a few diagrams that carry a decision, not a gallery. Every promised visual needs a register row, a caption, alt text, a source line, and a rights basis. No AI-generated diagram is presented as verified evidence.
+**Visual policy.** Each figure earns its place by carrying a decision or a boundary that prose alone would make harder to follow. The program is deliberately small: one figure in most parts, with the rest concentrated where a structure or a timeline is the argument. Captions, alt text, and source lines live in [`visuals.md`](visuals.md) and will be repeated in the manuscript in Stage 2. Any figure that fails the six-question test in [`docs/visuals.md`](docs/visuals.md) is removed from both this table and the register before drafting.
 
 ---
 
@@ -933,7 +1635,7 @@ python3 tools/estimate_book.py --chapters 24 --parts 6 \
 - **Index:** no index, as recorded in §5.7.
 - **Exercises:** 10–20 per chapter, graded from routine to open-ended; include implementation, debugging, analysis, and test-design tasks. Selected solutions are in Appendix B; every code answer is tested in the stated environment.
 - **Code:** Python 3.12 or later unless a listing states otherwise. Fenced blocks with a language tag; short lines; tested listings; no secrets or personal data; pseudocode labeled as pseudocode.
-- **Case studies:** label a composite; state the selection criteria; do not present one team’s experience as a general law. Incident data is anonymized and cited.
+- **Case studies:** label a composite; state the selection criteria; do not present one team’s experience as a general law. The running case is a composite, not a real organization; incident data is anonymized and cited.
 - **Version-sensitive claims:** name the tool, library, and version. “CI” or “Docker” without a version is not a reproducible claim.
 - **Companion references:** use the companion’s chapter title and number; do not link to a page or assume the reader owns both volumes at once.
 - **Research cutoff:** November 30, 2026. Later changes are historical claims.
@@ -968,6 +1670,8 @@ The practical emphasis changes the evidence: documented practice, tested example
 |---|---|---|
 | **Genre document** | `docs/genres/computing.md` | Full computing module set plus practical modules; no exceptions. |
 | **Index** | No index | Argument-led book; TOC, search, and glossary suffice. |
+| **Visual program** | 14 original figures, all `planned` in `visuals.md` | No third-party images are planned; every figure is produced for the book. |
+| **Table program** | 8 display tables, all registered in §6 | Method summaries and templates; no external dataset is planned. |
 | **Exercises and answer key** | 10–20 per chapter; selected solutions in Appendix B | Every code answer tested; open-ended answers get a rubric. |
 | **Translation policy** | Quote in English; give the original in a note when meaning depends on it | Applies to non-English sources and standards. |
 | **Calendar policy** | Gregorian | Dates in the text use the Gregorian calendar. |
@@ -980,7 +1684,9 @@ The practical emphasis changes the evidence: documented practice, tested example
 | **AI assistance** | Disclose as required; verify all code and claims | Applies to text and figures. |
 | **Companion volume** | *The Shape of Computation* | Boundary and topic ledger in §1.7. |
 
-### 9.5 Stage 1 planning protocol
+### 9.5 Stage 1 completion and revision protocol
+
+Stage 1 is complete. The 24 chapter entries, 14 visual rows, eight table entries, six parts, appendices, glossary, further reading, and budget are reconciled. The following rules govern any later revision:
 
 1. **Expand every chapter entry** using §4.7. Do not leave a field blank; write “none” only when the module is genuinely not used.
 2. **Keep the six-part, 24-chapter structure** unless a coverage audit shows a real gap or duplication. If the count changes, rerun the estimator and update §2, §8, §10, and `status.md` in the same change.

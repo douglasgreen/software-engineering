@@ -23,12 +23,13 @@ Both outlines share a topic-ownership ledger and a chapter-level companion ancho
 - **Parts:** The Engineering Frame; Design and Architecture; Construction and Verification; Reliability, Security, and Performance; Delivery and Operations; Evolution and Professional Practice.
 - **Framing:** every part has an introduction and a conclusion; there is no preface.
 - **Back matter:** four appendices (Engineering Templates and Checklists; Selected Exercise Solutions; Worked Case Study; Toolchain and Environment Guide), a glossary, and a further-reading guide. There is no index.
+- **Visual and table program:** 14 original figures and eight display-table entries, all planned and registered; no external dataset is required at Stage 1.
 - **Primary language:** Python 3.12 or later, with TypeScript, Go, SQL, Rust, C, and shell where they make a practical point clearer.
 - **Genre:** computing, following [`docs/genres/computing.md`](docs/genres/computing.md), with a worked example and an action checklist added to every chapter.
 
 ## Current state
 
-**Stage 0 — Set up the book — is complete.** The title, author, genre, metadata, README, basic outline, status record, and visual register are configured. The manuscript is intentionally not seeded yet; Stage 1 expands the chapter briefs into complete section plans, and Stage 2 creates the manuscript files.
+**Stage 1 — Plan the book — is complete.** The title, author, genre, metadata, README, detailed outline, status record, and visual register are configured. Every chapter entry now has numbered sections, an opening, a feature box, a debate, a worked example, an action checklist, visuals and tables, exercises, further reading, and connections. The manuscript is intentionally not seeded yet; Stage 2 creates the manuscript files from the plan.
 
 Because no manuscript files exist, `make check` will report missing Introduction, part, chapter, and appendix files until Stage 2. That is expected at this stage, not a defect in the plan.
 
