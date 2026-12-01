@@ -22,9 +22,11 @@ An owner is a part, a chapter, an appendix, or a named back-matter file. Use low
 
 ## Current datasets
 
+No datasets are planned at Stage 0. Appendix D’s version table uses source lines; if a table of survey, incident, or benchmark values is added, create the matching `data/<owner>/` record and verify every cell.
+
 | Dataset | Owner | Status | Printed table |
 |---|---|---|---|
-| [`appendix-b/`](appendix-b/README.md) | Appendix B | `verified` (demonstration) | App. B, Table 1 |
+| — | — | `not_started` | — |
 
 ## Adding a dataset
 

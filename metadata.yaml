@@ -1,12 +1,12 @@
 ---
-title: "The Template Book"
-subtitle: "A Demonstration of the Non-Fiction Book System"
-author: "Author Name"
-rights: "Dedicated to the Public Domain under CC0 1.0 Universal (2026)"
+title: "The Craft of Software Engineering"
+subtitle: "A Practical Foundation for Software Developers"
+author: "Douglas S. Green"
+rights: "Copyright © 2026 Douglas S. Green. All rights reserved."
 language: "en-US"
 lang: "en-US"
-genre: "general non-fiction"
-cover-image-alt: "Front cover of The Template Book by Author Name."
+genre: "computing"
+cover-image-alt: "Front cover of The Craft of Software Engineering by Douglas S. Green."
 # Accessibility metadata lives in tools/epub-metadata.xml and is injected into
 # the EPUB package document by tools/epub_metadata.py. Update that file before
 # release; do not claim accessModeSufficient="textual" if an image carries an

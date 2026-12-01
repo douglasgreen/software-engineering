@@ -1,6 +1,6 @@
 # Cover production record
 
-**Status:** Planned. The template ships without a cover image.
+**Status:** Planned. No cover image exists yet.
 
 `visuals.md` records interior maps, figures, and images. This file is the cover's production and rights record; the cover is not counted as an interior visual.
 
@@ -24,11 +24,11 @@ Add `cover.jpg` to this directory and fill in this record before release.
 
 ## Content
 
-- **Title:** [must match the cover]
-- **Subtitle:** [if used]
-- **Author:** [must match the cover]
+- **Title:** The Craft of Software Engineering
+- **Subtitle:** A Practical Foundation for Software Developers
+- **Author:** Douglas S. Green
 - **Front cover only:** no spine, back cover, bar code, pricing, or temporary promotion.
-- **Language:** [must match the book]
+- **Language:** en-US
 
 ## Prompt or brief
 
@@ -51,7 +51,7 @@ Add `cover.jpg` to this directory and fill in this record before release.
 
 ## Rights and disclosure
 
-- The CC0 dedication covers the book's original text, not the cover art. Record the cover's own rights basis.
+- The manuscript is Copyright © 2026 Douglas S. Green. The cover art has its own rights basis; record it here before release.
 - If the cover is AI-generated, disclose it in KDP as an AI-generated image.
 - Keep the generator's terms and the prompt history with the project files.
 - A print edition needs a separate wraparound cover with spine and back at the chosen trim size.
