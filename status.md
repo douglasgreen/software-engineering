@@ -2,7 +2,7 @@
 
 **Current stage:** 1 — Plan the book (complete)
 
-**Last updated:** November 30, 2026
+**Last updated:** December 1, 2026
 
 **Next action:** Stage 2 — seed every manuscript file from the Stage 1 outline. Do not draft prose yet.
 
@@ -125,7 +125,7 @@ Visual status vocabulary: `planned`, `sourced`, `produced`, `verified`. See [`do
 | Item | Decision or blocker | Owner | Next action |
 |---|---|---|---|
 | **Stage 1 gate** | Met: every planned file has an outline entry; the 14 figures and 8 table entries are registered; the budget reconciles. | Author | Begin Stage 2 seeding. |
-| **Companion boundary** | §1.7 of the outline fixes the division of coverage with *The Shape of Computation*. Every chapter has a companion anchor. | Author | Recheck chapter anchors and the topic ledger at integration. |
+| **Companion boundary** | §1.7 of the outline fixes the division of coverage with *The Shape of Computation*. Every chapter has a companion anchor; the anchors and topic ledger were reconciled on December 1, 2026. | Author | Recheck chapter anchors and the topic ledger at integration. |
 | **Manuscript** | No files are seeded. | Author | Create every planned file in Stage 2; do not draft prose before the skeleton passes. |
 | **Visual program** | 14 original figures are registered as `planned`. | Author | Produce the assets in Stage 6; verify grayscale, 3.5-inch legibility, captions, and alt text. |
 | **Data program** | No external dataset is planned; all tables are conceptual or template-based. | Author | Confirm during research; if measured values are added, create the matching `data/<owner>/` record. |
@@ -142,5 +142,6 @@ Visual status vocabulary: `planned`, `sourced`, `produced`, `verified`. See [`do
 
 | Date | Change | Stage affected |
 |---|---|---|
+| December 1, 2026 | Planning reconciliation with *The Shape of Computation*: clarified that Part 6 pairs positionally but not topically, added the open-problems/frontiers row to the topic ledger, made the anchor rule explicit, aligned the feature-box label standard with the chapters, added reciprocal companion anchors where the theoretical volume already points here, and recorded the answer-key budget rationale. No chapter, figure, table, or budget counts changed. | 1 |
 | November 30, 2026 | Stage 1 complete: expanded all 24 chapter entries with numbered sections, openings, feature boxes, debates, worked examples, action checklists, visuals/tables, exercises, further reading, and connections; registered 14 figures in `visuals.md`; added 8 display-table entries; updated the status skeleton and README. No manuscript files seeded. | 1 |
 | November 30, 2026 | Stage 0 setup: selected the title *The Craft of Software Engineering*, configured `metadata.yaml`, replaced the template README, wrote the six-part/24-chapter basic outline with the companion boundary and budget, reset `status.md`, and reset `visuals.md`. Removed the demonstration manuscript so no sample book remains. | 0 |

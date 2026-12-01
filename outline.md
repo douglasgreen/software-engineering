@@ -69,6 +69,7 @@ This volume owns the practical question — what a team should do, in what order
 3. **Shared examples may appear in both volumes, but from different angles.** This book analyzes the engineering decision; the companion analyzes the model. The same system may be used in both, with a different question.
 4. **Cross-references name the companion chapter, not a page.** A cross-book reference is editorial guidance, not a dependency the reader must resolve to understand the argument.
 5. **Every chapter has a companion anchor or an explicit “no direct counterpart” statement.** Stage 1 must fill this field and must not leave it blank.
+6. **Anchors are pointers, not a symmetric index.** A chapter names the companion chapter that supplies or uses its material; the companion chapter need not name it back. The topic ledger, not the anchor list, is the duplication test.
 
 **Topic ownership ledger.** This ledger is the working test for duplication. If a proposed section falls outside its owner, move it or cut it.
 
@@ -79,17 +80,18 @@ This volume owns the practical question — what a team should do, in what order
 | Code quality, testing, static assurance, debugging | This book, Chs. 9–12 | The companion proves properties; this book chooses evidence and workflow. |
 | Reliability, security, performance, privacy | This book, Chs. 13–16 | The companion supplies guarantees and impossibility results. |
 | Delivery, deployment, observability, incidents | This book, Chs. 17–20 | The companion supplies distributed and concurrency theory. |
-| Maintenance, documentation, teams, professionalism | This book, Chs. 21–24 | The companion has no direct counterpart except the closing limits chapter. |
+| Maintenance, documentation, teams, professionalism | This book, Chs. 21–24 | The companion has no direct counterpart; its Ch. 24 closes on open problems, not professional practice. |
 | Models of computation, automata, grammars | The companion, Chs. 1–4 | This book does not teach formal language theory. |
 | Semantics, logic, types, verification | The companion, Chs. 5–8 | This book uses type checkers and tests; it does not derive soundness. |
 | Algorithm analysis, complexity, hardness | The companion, Chs. 9–12 | This book profiles and benchmarks; it does not prove complexity classes. |
 | Information, randomness, cryptography, learning theory | The companion, Chs. 13–16 | This book applies security and privacy practice; it does not define cryptographic security. |
 | Concurrency and distributed theory | The companion, Chs. 17–20 | This book designs for failure and operates systems; it does not prove impossibility results. |
 | Language implementation, data/query theory, machine models | The companion, Chs. 21–23 | This book packages, builds, and ships; it does not build a compiler. |
+| Open problems and frontiers | The companion, Ch. 24 | This book’s closing chapter covers professional judgment; it does not forecast technology. |
 
-**Reading the pair.** The two volumes can be read in three orders: *paired* (read each part of this book with the matching part of the companion), *practice first* (read this book, then the companion for the theory behind the practices), or *theory first* (read the companion, then return here for the decisions it enables). The part pairing is: 1↔1, 2↔2, 3↔3, 4↔4, 5↔5, 6↔6. The chapter-level companion anchors below make the paired path usable without a second table of contents.
+**Reading the pair.** The two volumes can be read in three orders: *paired* (read each part of this book with the matching part of the companion), *practice first* (read this book, then the companion for the theory behind the practices), or *theory first* (read the companion, then return here for the decisions it enables). Parts 1–5 pair topically: 1↔1 through 5↔5. Part 6 pairs positionally — both volumes close there — but not topically: this book’s Part 6 covers evolution and professional practice, while the companion’s covers implementation and frontiers. The chapter-level companion anchors below make the paired path usable without a second table of contents.
 
-**Stage 1 check (complete).** The companion outline’s chapter grid and topic ledger were read before the detailed entries were sealed. Every chapter has a companion anchor and a do-not-duplicate boundary. If a later revision cannot assign a section to one owner, split it: state the practical decision here and the theoretical result there. Do not solve an overlap by writing the same explanation twice.
+**Stage 1 check (complete).** The companion outline’s chapter grid and topic ledger have been read and reconciled. Every chapter has a companion anchor and a do-not-duplicate boundary. Anchors are pointers, not a symmetric index; the topic ledger is the duplication test. If a later revision cannot assign a section to one owner, split it: state the practical decision here and the theoretical result there. Do not solve an overlap by writing the same explanation twice.
 
 ---
 
@@ -189,7 +191,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** models of computation and formal semantics are the companion’s Chs. 1–8. This chapter defines the engineering context, not the theory of the program.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 1, “What Computation Is.”
+**Companion anchor:** *The Shape of Computation*, Ch. 1, “What Computation Is,” and Ch. 2, “Models of Computation.”
 
 **Python and other languages:** Python for the running example; a short shell script for contrast.
 
@@ -487,7 +489,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** relational algebra, query complexity, and consistency theory are the companion’s Chs. 20 and 22. This chapter makes a data design; it does not derive the model.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 22, “Data and Query Models,” and Ch. 20, “Consistency, Time, and Replication.”
+**Companion anchor:** *The Shape of Computation*, Ch. 13, “Information and Coding,” Ch. 20, “Consistency, Time, and Replication,” and Ch. 22, “Data and Query Models.”
 
 **Python and other languages:** Python with SQLAlchemy and PostgreSQL; SQL for the queries.
 
@@ -644,7 +646,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** verification and proof are the companion’s Ch. 8. This chapter chooses a testing portfolio; it does not compare formal assurance methods.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 8, “Verification and Proof.”
+**Companion anchor:** *The Shape of Computation*, Ch. 6, “Logic and Specification,” and Ch. 8, “Verification and Proof.”
 
 **Python and other languages:** Python `pytest`, `coverage`, and Hypothesis; a small property-based test.
 
@@ -691,7 +693,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** undecidability and type soundness are the companion’s Chs. 4 and 7. This chapter chooses tools and a review process within those limits.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 4, “Computability and Undecidability,” and Ch. 7, “Types and Type Systems.”
+**Companion anchor:** *The Shape of Computation*, Ch. 3, “Machines, Grammars, and Languages,” Ch. 4, “Computability and Undecidability,” and Ch. 7, “Types and Type Systems.”
 
 **Python and other languages:** Python `mypy`, `pyright`, and `ruff`; a small mutation-testing example.
 
@@ -801,7 +803,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** distributed impossibility and consistency theory are the companion’s Chs. 19–20. This chapter designs a response; it does not prove what is impossible.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 17, “Concurrency and Its Semantics,” and Ch. 19, “Distributed Computing Theory.”
+**Companion anchor:** *The Shape of Computation*, Ch. 8, “Verification and Proof,” Ch. 17, “Concurrency and Its Semantics,” and Ch. 19, “Distributed Computing Theory.”
 
 **Python and other languages:** Python with `httpx` and a retry library; a fault-injection test.
 
@@ -848,7 +850,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** complexity theory and machine models are the companion’s Chs. 9 and 23. This chapter measures and tunes a real system; it does not derive asymptotic bounds.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 9, “Measuring Computation,” and Ch. 23, “Machines and Performance Models.”
+**Companion anchor:** *The Shape of Computation*, Ch. 9, “Measuring Computation,” Ch. 10, “Complexity Classes and Hardness,” Ch. 12, “Hardness in Practice,” and Ch. 23, “Machines and Performance Models.”
 
 **Python and other languages:** Python `cProfile`, `py-spy`, and `pytest-benchmark`; SQL query plans; a C extension only if the measurement justifies it.
 
@@ -895,7 +897,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** cryptographic definitions and proofs are the companion’s Ch. 15. This chapter applies security engineering; it does not invent or certify cryptography.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 15, “Foundations of Cryptography.”
+**Companion anchor:** *The Shape of Computation*, Ch. 14, “Randomness and Probabilistic Computation,” and Ch. 15, “Foundations of Cryptography.”
 
 **Python and other languages:** Python with a standard auth library; an OWASP example; no production secrets in the repository.
 
@@ -1005,7 +1007,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** compiler implementation and language semantics are the companion’s Ch. 21. This chapter ships an artifact; it does not build a compiler.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 21, “Programming Language Implementation.”
+**Companion anchor:** *The Shape of Computation*, Ch. 13, “Information and Coding,” and Ch. 21, “Programming Language Implementation.”
 
 **Python and other languages:** Python `pyproject.toml`, `uv`, Docker; a shell script for the build.
 
@@ -1350,7 +1352,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Exclusions / companion boundary:** open problems in computation are the companion’s Ch. 24. This chapter addresses conduct and responsibility; it does not forecast technology.
 
-**Companion anchor:** *The Shape of Computation*, Ch. 24, “Frontiers of Computation.”
+**Companion anchor:** *The Shape of Computation*, Ch. 24, “Frontiers of Computation” — the paired closing chapter; the topics differ.
 
 **Python and other languages:** none required; a licensing checklist for dependencies.
 
@@ -1393,7 +1395,7 @@ Every chapter entry above implements this standard. A later revision must keep t
 2. **Opening.** A concrete reader problem, documented case, or tested result that makes the question urgent; label a composite if one is used.
 3. **Framing.** The system, language, version, environment, and scope the chapter assumes.
 4. **Roadmap.** A paragraph that matches the final numbered sections.
-5. **Feature box.** A 150–250-word code walkthrough or architecture decision, led by **The code.** or **The tradeoff.**.
+5. **Feature box.** A 150–250-word code walkthrough, architecture decision, or measurement, led by **The code.**, **The tradeoff.**, or **The measure.**.
 6. **Debate.** A real engineering disagreement with four subsections: what is settled, what is open, the lesson, and the map of positions.
 7. **Implications.** What follows for practice, safety, or policy, supported by the chapter.
 8. **Worked example.** A complete case with inputs, steps, output, a mistake, and its correction.
@@ -1464,6 +1466,8 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 **Data/visual dependencies:** none.
 
 **Word target:** 6,000.
+
+**Budget note.** The 12-page allowance is smaller than the theoretical volume’s 15-page key because the long worked example lives in Appendix C. It remains a selected-solution key, not a complete manual.
 
 ### 5.3 Appendix C — Worked Case Study: From Requirements to Operations
 
