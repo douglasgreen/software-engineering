@@ -1,6 +1,6 @@
 # Visual Register
 
-**Status:** Stage 1. Fourteen interior figures are registered and planned; none is sourced or produced. The marketing cover is recorded separately in [`images/cover.md`](images/cover.md).
+**Status:** Stage 2. Fourteen interior figures are registered and planned; none is sourced or produced. The marketing cover is recorded separately in [`images/cover.md`](images/cover.md).
 
 **Authority.** This file is the book-specific register of maps, figures, and images. The invariant visual system is [`docs/visuals.md`](docs/visuals.md). The book plan is [`outline.md`](outline.md). Data tables are recorded in the outline and in [`data/`](data/).
 

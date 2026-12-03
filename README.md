@@ -23,15 +23,15 @@ Both outlines share a topic-ownership ledger and a chapter-level companion ancho
 - **Parts:** The Engineering Frame; Design and Architecture; Construction and Verification; Reliability, Security, and Performance; Delivery and Operations; Evolution and Professional Practice.
 - **Framing:** every part has an introduction and a conclusion; there is no preface.
 - **Back matter:** four appendices (Engineering Templates and Checklists; Selected Exercise Solutions; Worked Case Study; Toolchain and Environment Guide), a glossary, and a further-reading guide. There is no index.
-- **Visual and table program:** 14 original figures and eight display-table entries, all planned and registered; no external dataset is required at Stage 1.
+- **Visual and table program:** 14 original figures and eight display-table entries, all planned and registered; no external dataset is planned.
 - **Primary language:** Python 3.12 or later, with TypeScript, Go, SQL, Rust, C, and shell where they make a practical point clearer.
 - **Genre:** computing, following [`docs/genres/computing.md`](docs/genres/computing.md), with a worked example and an action checklist added to every chapter.
 
 ## Current state
 
-**Stage 1 — Plan the book — is complete.** The title, author, genre, metadata, README, detailed outline, status record, and visual register are configured. Every chapter entry now has numbered sections, an opening, a feature box, a debate, a worked example, an action checklist, visuals and tables, exercises, further reading, and connections. The manuscript is intentionally not seeded yet; Stage 2 creates the manuscript files from the plan.
+**Stage 2 — Seed every manuscript file — is complete.** All 43 planned files under `front/`, `body/`, and `back/` exist and contain their Stage 1 outline entries and architecture headings. `make check --strict` passes. The files are structural seeds, not drafts: research begins in Stage 3, and the word counts remain far below the drafting targets.
 
-Because no manuscript files exist, `make check` will report missing Introduction, part, chapter, and appendix files until Stage 2. That is expected at this stage, not a defect in the plan.
+The manuscript is not ready to publish. `make budget` will report expected drift between the seeded word count and the planning allowance until Stage 4. Visual assets and data records are still outstanding.
 
 ## Repository map
 
@@ -39,9 +39,9 @@ Because no manuscript files exist, `make check` will report missing Introduction
 |---|---|
 | [`metadata.yaml`](metadata.yaml) | Title, subtitle, author, rights, language, genre, cover alt text. |
 | [`outline.md`](outline.md) | The plan: overview, companion boundary, six parts, 24 chapter briefs, back matter, tables, visuals, budget, conventions, manifest. |
-| [`status.md`](status.md) | Current stage, planned files, production state, open decisions, change log. |
-| [`visuals.md`](visuals.md) | Visual register and the rules for adding figures. No interior visual is promised yet. |
-| [`outline.md` §10](outline.md#10-manuscript-manifest) | The complete planned manuscript manifest; the `front/`, `body/`, and `back/` files are created in Stage 2. |
+| [`status.md`](status.md) | Current stage, the 43 seeded files, production state, open decisions, change log. |
+| [`visuals.md`](visuals.md) | Visual register and the rules for adding figures. Fourteen figures are planned; none is produced. |
+| [`outline.md` §10](outline.md#10-manuscript-manifest) | The complete manuscript manifest; every path is linked and seeded. |
 | [`data/`](data/README.md) | Records behind any future display table. No external dataset is planned. |
 | [`images/`](images/README.md) | Cover and visual assets. No asset exists yet. |
 | [`docs/`](docs/writing-process.md) | The invariant writing, evidence, design, data, visual, and Kindle system. |
@@ -52,7 +52,7 @@ Because no manuscript files exist, `make check` will report missing Introduction
 Requirements: Python 3, Pandoc, GNU Make, and, for the cover and PDF proof, ImageMagick 7 and WeasyPrint. EPUBCheck is optional but recommended; ACE and `lychee` are optional release checks.
 
 ```bash
-make check       # structural checker; requires the Stage 2 manuscript
+make check       # structural checker over the seeded manuscript
 make check-data  # data records and printed-table parity
 make budget      # body words vs. the outline budget, with text pages
 make sizing      # calibrated chapter, Introduction, and appendix estimate

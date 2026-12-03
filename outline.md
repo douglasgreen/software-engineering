@@ -1,6 +1,6 @@
 # The Craft of Software Engineering — Book Outline
 
-**Status:** Stage 1 complete plan. The title, author, genre, part structure, chapter grid, back matter, visual program, table register, and budget are fixed. Every chapter entry includes a Stage 1 plan: numbered sections, opening, feature box, debate, worked example, action checklist, visuals and tables, exercises, further reading, and connections. No manuscript files are seeded; Stage 2 creates them.
+**Status:** Stage 2 complete. The title, author, genre, part structure, chapter grid, back matter, visual program, table register, and budget are fixed. Every chapter entry includes a Stage 1 plan: numbered sections, opening, feature box, debate, worked example, action checklist, visuals and tables, exercises, further reading, and connections. All 43 manuscript files are seeded and pass `make check --strict`; they are not researched or drafted. Stage 3 begins research.
 
 **Authority.** This file is the book plan. [`status.md`](status.md) is the current state. [`visuals.md`](visuals.md) is the visual register. The invariant process is [`docs/writing-process.md`](docs/writing-process.md).
 
@@ -136,7 +136,7 @@ The plan is **Medium** by the template’s length bands: 24 chapters in six part
 
 ### 3.2 Introduction
 
-**File:** `front/00-introduction.md`
+**File:** [front/00-introduction.md](front/00-introduction.md)
 
 **Purpose.** State the book’s problem, thesis, method, scope, and route; establish the practical voice; and explain how the companion volume is used.
 
@@ -161,7 +161,7 @@ The plan is **Medium** by the template’s length bands: 24 chapters in six part
 
 ## 4. Parts and Chapters
 
-Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, coverage, companion anchor, numbered sections, opening, feature box, debate, worked example, action checklist, visuals and tables, exercises, further reading, and connections, with a word target. The shared protocol is recorded in §4.7.
+Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, coverage, companion anchor, numbered sections, opening, feature box, debate, worked example, action checklist, visuals and tables, exercises, further reading, and connections, with a word target. The corresponding file is seeded from this entry and carries the same plan plus its architecture headings. The shared protocol is recorded in §4.7.
 
 ### 4.1 Part 1 — The Engineering Frame
 
@@ -173,15 +173,15 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Part argument:** Software engineering begins when a program must satisfy other people, survive change, and operate under constraints. The engineering frame is not paperwork; it is the set of decisions that determine whether the later work solves the right problem.
 
-**Part introduction:** `body/01-part/00-part-introduction.md`. States the part’s question, explains why coding skill is not enough, and previews the route from product to measurement. **Word target:** 1,000.
+**Part introduction:** [body/01-part/00-part-introduction.md](body/01-part/00-part-introduction.md). States the part’s question, explains why coding skill is not enough, and previews the route from product to measurement. **Word target:** 1,000.
 
-**Part conclusion:** `body/01-part/05-part-conclusion.md`. Harvests the part’s claims and bridges to design. **Word target:** 500.
+**Part conclusion:** [body/01-part/05-part-conclusion.md](body/01-part/05-part-conclusion.md). Harvests the part’s claims and bridges to design. **Word target:** 500.
 
 **Hand-off:** Part 2 asks how to shape a system once the problem and constraints are visible.
 
 #### Chapter 1 — From Program to Product
 
-**File:** `body/01-part/01-chapter-1.md`
+**File:** [body/01-part/01-chapter-1.md](body/01-part/01-chapter-1.md)
 
 **Guiding question:** When does writing code become software engineering?
 
@@ -228,7 +228,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 2 — Requirements and Discovery
 
-**File:** `body/01-part/02-chapter-2.md`
+**File:** [body/01-part/02-chapter-2.md](body/01-part/02-chapter-2.md)
 
 **Guiding question:** How do we learn what to build before building it?
 
@@ -275,7 +275,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 3 — Planning and Estimation Under Uncertainty
 
-**File:** `body/01-part/03-chapter-3.md`
+**File:** [body/01-part/03-chapter-3.md](body/01-part/03-chapter-3.md)
 
 **Guiding question:** How can a team plan when the work is not yet understood?
 
@@ -322,7 +322,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 4 — Measurement and Evidence
 
-**File:** `body/01-part/04-chapter-4.md`
+**File:** [body/01-part/04-chapter-4.md](body/01-part/04-chapter-4.md)
 
 **Guiding question:** Which numbers help a software team make better decisions, and which mislead?
 
@@ -377,15 +377,15 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Part argument:** Most long-term design quality is boundary quality. Modules, services, schemas, and APIs are contracts; good contracts hide decisions, make change local, and make failure visible.
 
-**Part introduction:** `body/02-part/00-part-introduction.md`. States the part’s question, explains why boundaries outlive code, and previews the route from modules to APIs. **Word target:** 1,000.
+**Part introduction:** [body/02-part/00-part-introduction.md](body/02-part/00-part-introduction.md). States the part’s question, explains why boundaries outlive code, and previews the route from modules to APIs. **Word target:** 1,000.
 
-**Part conclusion:** `body/02-part/05-part-conclusion.md`. Harvests the part’s claims and bridges to construction. **Word target:** 500.
+**Part conclusion:** [body/02-part/05-part-conclusion.md](body/02-part/05-part-conclusion.md). Harvests the part’s claims and bridges to construction. **Word target:** 500.
 
 **Hand-off:** Part 3 asks how to build and verify the code inside those boundaries.
 
 #### Chapter 5 — Modular Design
 
-**File:** `body/02-part/01-chapter-5.md`
+**File:** [body/02-part/01-chapter-5.md](body/02-part/01-chapter-5.md)
 
 **Guiding question:** What makes a module a good boundary?
 
@@ -432,7 +432,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 6 — Architecture and Quality Attributes
 
-**File:** `body/02-part/02-chapter-6.md`
+**File:** [body/02-part/02-chapter-6.md](body/02-part/02-chapter-6.md)
 
 **Guiding question:** How do we choose an architecture when every choice trades one quality for another?
 
@@ -479,7 +479,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 7 — Data and State
 
-**File:** `body/02-part/03-chapter-7.md`
+**File:** [body/02-part/03-chapter-7.md](body/02-part/03-chapter-7.md)
 
 **Guiding question:** How should an application represent and change its state?
 
@@ -526,7 +526,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 8 — APIs and Integration
 
-**File:** `body/02-part/04-chapter-8.md`
+**File:** [body/02-part/04-chapter-8.md](body/02-part/04-chapter-8.md)
 
 **Guiding question:** How do we connect systems without coupling their failures?
 
@@ -581,15 +581,15 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Part argument:** Construction is not typing. It is the disciplined production of evidence: readable code, tests at the right level, static checks that catch what tests miss, and diagnosis that finds causes rather than symptoms.
 
-**Part introduction:** `body/03-part/00-part-introduction.md`. States the part’s question, explains why “it compiles” is not evidence, and previews the route from code quality to debugging. **Word target:** 1,000.
+**Part introduction:** [body/03-part/00-part-introduction.md](body/03-part/00-part-introduction.md). States the part’s question, explains why “it compiles” is not evidence, and previews the route from code quality to debugging. **Word target:** 1,000.
 
-**Part conclusion:** `body/03-part/05-part-conclusion.md`. Harvests the part’s claims and bridges to reliability. **Word target:** 500.
+**Part conclusion:** [body/03-part/05-part-conclusion.md](body/03-part/05-part-conclusion.md). Harvests the part’s claims and bridges to reliability. **Word target:** 500.
 
 **Hand-off:** Part 4 asks how to keep the system safe, fast, and responsible once it is running.
 
 #### Chapter 9 — Code That Lasts
 
-**File:** `body/03-part/01-chapter-9.md`
+**File:** [body/03-part/01-chapter-9.md](body/03-part/01-chapter-9.md)
 
 **Guiding question:** What makes code easy to change rather than merely correct?
 
@@ -636,7 +636,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 10 — Testing Strategy
 
-**File:** `body/03-part/02-chapter-10.md`
+**File:** [body/03-part/02-chapter-10.md](body/03-part/02-chapter-10.md)
 
 **Guiding question:** How much testing is enough, and at which level?
 
@@ -683,7 +683,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 11 — Static Assurance and Review
 
-**File:** `body/03-part/03-chapter-11.md`
+**File:** [body/03-part/03-chapter-11.md](body/03-part/03-chapter-11.md)
 
 **Guiding question:** What can tools and reviewers catch before the code runs?
 
@@ -730,7 +730,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 12 — Debugging and Diagnosis
 
-**File:** `body/03-part/04-chapter-12.md`
+**File:** [body/03-part/04-chapter-12.md](body/03-part/04-chapter-12.md)
 
 **Guiding question:** How do we find the cause of a failure instead of guessing?
 
@@ -785,15 +785,15 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Part argument:** Reliability, performance, security, and privacy are not features added at the end. They are properties of the system’s design, measured against a workload, a threat model, and a set of obligations.
 
-**Part introduction:** `body/04-part/00-part-introduction.md`. States the part’s question, explains why “it works” is not a quality claim, and previews the route from failure to responsibility. **Word target:** 1,000.
+**Part introduction:** [body/04-part/00-part-introduction.md](body/04-part/00-part-introduction.md). States the part’s question, explains why “it works” is not a quality claim, and previews the route from failure to responsibility. **Word target:** 1,000.
 
-**Part conclusion:** `body/04-part/05-part-conclusion.md`. Harvests the part’s claims and bridges to delivery. **Word target:** 500.
+**Part conclusion:** [body/04-part/05-part-conclusion.md](body/04-part/05-part-conclusion.md). Harvests the part’s claims and bridges to delivery. **Word target:** 500.
 
 **Hand-off:** Part 5 asks how to deliver and operate the system without losing the qualities established here.
 
 #### Chapter 13 — Designing for Failure
 
-**File:** `body/04-part/01-chapter-13.md`
+**File:** [body/04-part/01-chapter-13.md](body/04-part/01-chapter-13.md)
 
 **Guiding question:** How should a system behave when its dependencies fail?
 
@@ -840,7 +840,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 14 — Performance Engineering
 
-**File:** `body/04-part/02-chapter-14.md`
+**File:** [body/04-part/02-chapter-14.md](body/04-part/02-chapter-14.md)
 
 **Guiding question:** How do we make software faster without making it worse?
 
@@ -887,7 +887,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 15 — Security Engineering
 
-**File:** `body/04-part/03-chapter-15.md`
+**File:** [body/04-part/03-chapter-15.md](body/04-part/03-chapter-15.md)
 
 **Guiding question:** How do we design software that resists realistic attacks?
 
@@ -934,7 +934,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 16 — Privacy, Safety, and Responsible Software
 
-**File:** `body/04-part/04-chapter-16.md`
+**File:** [body/04-part/04-chapter-16.md](body/04-part/04-chapter-16.md)
 
 **Guiding question:** What responsibilities come with collecting data and deploying automated decisions?
 
@@ -989,15 +989,15 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Part argument:** Delivery is a feedback system. Reproducible builds, automated gates, small batches, progressive rollout, and observability determine how quickly a team can learn and how safely it can recover.
 
-**Part introduction:** `body/05-part/00-part-introduction.md`. States the part’s question, explains why deployment is a design problem, and previews the route from builds to incidents. **Word target:** 1,000.
+**Part introduction:** [body/05-part/00-part-introduction.md](body/05-part/00-part-introduction.md). States the part’s question, explains why deployment is a design problem, and previews the route from builds to incidents. **Word target:** 1,000.
 
-**Part conclusion:** `body/05-part/05-part-conclusion.md`. Harvests the part’s claims and bridges to evolution. **Word target:** 500.
+**Part conclusion:** [body/05-part/05-part-conclusion.md](body/05-part/05-part-conclusion.md). Harvests the part’s claims and bridges to evolution. **Word target:** 500.
 
 **Hand-off:** Part 6 asks how to keep the system and the team healthy over years.
 
 #### Chapter 17 — Builds, Packages, and Environments
 
-**File:** `body/05-part/01-chapter-17.md`
+**File:** [body/05-part/01-chapter-17.md](body/05-part/01-chapter-17.md)
 
 **Guiding question:** How do we make a build reproducible and a dependency update safe?
 
@@ -1044,7 +1044,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 18 — Continuous Integration and Delivery
 
-**File:** `body/05-part/02-chapter-18.md`
+**File:** [body/05-part/02-chapter-18.md](body/05-part/02-chapter-18.md)
 
 **Guiding question:** How do we shorten the path from commit to production without losing control?
 
@@ -1091,7 +1091,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 19 — Deployment and Infrastructure
 
-**File:** `body/05-part/03-chapter-19.md`
+**File:** [body/05-part/03-chapter-19.md](body/05-part/03-chapter-19.md)
 
 **Guiding question:** How do we run software reliably on infrastructure we do not fully control?
 
@@ -1138,7 +1138,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 20 — Observability and Incident Response
 
-**File:** `body/05-part/04-chapter-20.md`
+**File:** [body/05-part/04-chapter-20.md](body/05-part/04-chapter-20.md)
 
 **Guiding question:** How do we know what a production system is doing, and what do we do when it fails?
 
@@ -1193,15 +1193,15 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 **Part argument:** Software is mostly maintained, not greenfield. The ability to change a system depends on its code, its documentation, its team boundaries, and the judgment of the people responsible for it.
 
-**Part introduction:** `body/06-part/00-part-introduction.md`. States the part’s question, explains why maintenance is the default state, and previews the route from legacy systems to professional responsibility. **Word target:** 1,000.
+**Part introduction:** [body/06-part/00-part-introduction.md](body/06-part/00-part-introduction.md). States the part’s question, explains why maintenance is the default state, and previews the route from legacy systems to professional responsibility. **Word target:** 1,000.
 
-**Part conclusion:** `body/06-part/05-part-conclusion.md`. Harvests the book’s claims, states what practice can and cannot settle, and closes without a bridge to a sequel. **Word target:** 500.
+**Part conclusion:** [body/06-part/05-part-conclusion.md](body/06-part/05-part-conclusion.md). Harvests the book’s claims, states what practice can and cannot settle, and closes without a bridge to a sequel. **Word target:** 500.
 
 **Hand-off:** The book ends with the reader’s own practice; the companion volume supplies the theory behind it.
 
 #### Chapter 21 — Maintenance and Legacy Systems
 
-**File:** `body/06-part/01-chapter-21.md`
+**File:** [body/06-part/01-chapter-21.md](body/06-part/01-chapter-21.md)
 
 **Guiding question:** How do we change software that we did not write and cannot stop running?
 
@@ -1248,7 +1248,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 22 — Documentation and Knowledge
 
-**File:** `body/06-part/02-chapter-22.md`
+**File:** [body/06-part/02-chapter-22.md](body/06-part/02-chapter-22.md)
 
 **Guiding question:** What documentation does a team actually need, and how does it stay true?
 
@@ -1295,7 +1295,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 23 — Teams, Process, and Organization
 
-**File:** `body/06-part/03-chapter-23.md`
+**File:** [body/06-part/03-chapter-23.md](body/06-part/03-chapter-23.md)
 
 **Guiding question:** How do team structure and process shape the software that gets built?
 
@@ -1342,7 +1342,7 @@ Each entry below is a Stage 1 plan. It fixes the chapter’s question, claim, co
 
 #### Chapter 24 — The Professional Engineer
 
-**File:** `body/06-part/04-chapter-24.md`
+**File:** [body/06-part/04-chapter-24.md](body/06-part/04-chapter-24.md)
 
 **Guiding question:** What does it mean to act as a professional engineer rather than a tool user?
 
@@ -1429,7 +1429,7 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 
 ### 5.1 Appendix A — Engineering Templates and Checklists
 
-**File:** `back/00-appendix-a.md`
+**File:** [back/00-appendix-a.md](back/00-appendix-a.md)
 
 **Purpose.** Give the reader a compact set of reusable artifacts that implement the book’s methods without retyping them from the chapters.
 
@@ -1450,7 +1450,7 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 
 ### 5.2 Appendix B — Selected Exercise Solutions
 
-**File:** `back/01-appendix-b.md`
+**File:** [back/01-appendix-b.md](back/01-appendix-b.md)
 
 **Purpose.** Provide worked solutions for selected exercises from every chapter. The appendix is an answer key for self-study, not a complete solution manual.
 
@@ -1471,7 +1471,7 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 
 ### 5.3 Appendix C — Worked Case Study: From Requirements to Operations
 
-**File:** `back/02-appendix-c.md`
+**File:** [back/02-appendix-c.md](back/02-appendix-c.md)
 
 **Purpose.** Integrate the book’s practices in one complete case: a small Python service carried from a fuzzy request to a running, observable system.
 
@@ -1493,7 +1493,7 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 
 ### 5.4 Appendix D — Toolchain and Environment Guide
 
-**File:** `back/03-appendix-d.md`
+**File:** [back/03-appendix-d.md](back/03-appendix-d.md)
 
 **Purpose.** Record the tools, versions, and commands used in the book so a reader can reproduce the examples without guessing.
 
@@ -1514,7 +1514,7 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 
 ### 5.5 Glossary
 
-**File:** `back/04-glossary.md`
+**File:** [back/04-glossary.md](back/04-glossary.md)
 
 **Purpose.** Define the book’s specialized terms in a reader-facing reference. The glossary is named back matter, not an appendix.
 
@@ -1531,7 +1531,7 @@ Back matter contains four appendices, a glossary, and a further-reading guide. A
 
 ### 5.6 Further Reading
 
-**File:** `back/05-further-reading.md`
+**File:** [back/05-further-reading.md](back/05-further-reading.md)
 
 **Purpose.** Provide a selective, annotated guide to the works a reader should consult next. It is a reader’s guide, not a second citation list; claim citations stay in each chapter’s combined notes.
 
@@ -1707,52 +1707,52 @@ Stage 1 is complete. The 24 chapter entries, 14 visual rows, eight table entries
 
 ## 10. Manuscript Manifest
 
-The manifest is the complete Stage 2 target. Paths are shown as code until the files are seeded; Stage 2 converts each path to a link and adds the file to `status.md`. File names use a sequential two-digit prefix inside each directory; chapter numbers are global and need not match the local prefix.
+The manifest is the complete seeded manuscript. Every path below is a link to the file; every file has a row in `status.md`. File names use a sequential two-digit prefix inside each directory; chapter numbers are global and need not match the local prefix.
 
 | File | Unit | Notes |
 |---|---|---|
-| `front/00-introduction.md` | Introduction | 10,000 words; no preface. |
-| `body/01-part/00-part-introduction.md` | Part 1 Introduction | 1,000 words. |
-| `body/01-part/01-chapter-1.md` | Chapter 1 | From Program to Product. |
-| `body/01-part/02-chapter-2.md` | Chapter 2 | Requirements and Discovery. |
-| `body/01-part/03-chapter-3.md` | Chapter 3 | Planning and Estimation Under Uncertainty. |
-| `body/01-part/04-chapter-4.md` | Chapter 4 | Measurement and Evidence. |
-| `body/01-part/05-part-conclusion.md` | Part 1 Conclusion | 500 words. |
-| `body/02-part/00-part-introduction.md` | Part 2 Introduction | 1,000 words. |
-| `body/02-part/01-chapter-5.md` | Chapter 5 | Modular Design. |
-| `body/02-part/02-chapter-6.md` | Chapter 6 | Architecture and Quality Attributes. |
-| `body/02-part/03-chapter-7.md` | Chapter 7 | Data and State. |
-| `body/02-part/04-chapter-8.md` | Chapter 8 | APIs and Integration. |
-| `body/02-part/05-part-conclusion.md` | Part 2 Conclusion | 500 words. |
-| `body/03-part/00-part-introduction.md` | Part 3 Introduction | 1,000 words. |
-| `body/03-part/01-chapter-9.md` | Chapter 9 | Code That Lasts. |
-| `body/03-part/02-chapter-10.md` | Chapter 10 | Testing Strategy. |
-| `body/03-part/03-chapter-11.md` | Chapter 11 | Static Assurance and Review. |
-| `body/03-part/04-chapter-12.md` | Chapter 12 | Debugging and Diagnosis. |
-| `body/03-part/05-part-conclusion.md` | Part 3 Conclusion | 500 words. |
-| `body/04-part/00-part-introduction.md` | Part 4 Introduction | 1,000 words. |
-| `body/04-part/01-chapter-13.md` | Chapter 13 | Designing for Failure. |
-| `body/04-part/02-chapter-14.md` | Chapter 14 | Performance Engineering. |
-| `body/04-part/03-chapter-15.md` | Chapter 15 | Security Engineering. |
-| `body/04-part/04-chapter-16.md` | Chapter 16 | Privacy, Safety, and Responsible Software. |
-| `body/04-part/05-part-conclusion.md` | Part 4 Conclusion | 500 words. |
-| `body/05-part/00-part-introduction.md` | Part 5 Introduction | 1,000 words. |
-| `body/05-part/01-chapter-17.md` | Chapter 17 | Builds, Packages, and Environments. |
-| `body/05-part/02-chapter-18.md` | Chapter 18 | Continuous Integration and Delivery. |
-| `body/05-part/03-chapter-19.md` | Chapter 19 | Deployment and Infrastructure. |
-| `body/05-part/04-chapter-20.md` | Chapter 20 | Observability and Incident Response. |
-| `body/05-part/05-part-conclusion.md` | Part 5 Conclusion | 500 words. |
-| `body/06-part/00-part-introduction.md` | Part 6 Introduction | 1,000 words. |
-| `body/06-part/01-chapter-21.md` | Chapter 21 | Maintenance and Legacy Systems. |
-| `body/06-part/02-chapter-22.md` | Chapter 22 | Documentation and Knowledge. |
-| `body/06-part/03-chapter-23.md` | Chapter 23 | Teams, Process, and Organization. |
-| `body/06-part/04-chapter-24.md` | Chapter 24 | The Professional Engineer. |
-| `body/06-part/05-part-conclusion.md` | Part 6 Conclusion | 500 words; closes the book. |
-| `back/00-appendix-a.md` | Appendix A | Engineering Templates and Checklists. |
-| `back/01-appendix-b.md` | Appendix B | Selected Exercise Solutions. |
-| `back/02-appendix-c.md` | Appendix C | Worked Case Study. |
-| `back/03-appendix-d.md` | Appendix D | Toolchain and Environment Guide. |
-| `back/04-glossary.md` | Glossary | Named back matter. |
-| `back/05-further-reading.md` | Further Reading | Named back matter; no index. |
+| [front/00-introduction.md](front/00-introduction.md) | Introduction | 10,000 words; no preface. |
+| [body/01-part/00-part-introduction.md](body/01-part/00-part-introduction.md) | Part 1 Introduction | 1,000 words. |
+| [body/01-part/01-chapter-1.md](body/01-part/01-chapter-1.md) | Chapter 1 | From Program to Product. |
+| [body/01-part/02-chapter-2.md](body/01-part/02-chapter-2.md) | Chapter 2 | Requirements and Discovery. |
+| [body/01-part/03-chapter-3.md](body/01-part/03-chapter-3.md) | Chapter 3 | Planning and Estimation Under Uncertainty. |
+| [body/01-part/04-chapter-4.md](body/01-part/04-chapter-4.md) | Chapter 4 | Measurement and Evidence. |
+| [body/01-part/05-part-conclusion.md](body/01-part/05-part-conclusion.md) | Part 1 Conclusion | 500 words. |
+| [body/02-part/00-part-introduction.md](body/02-part/00-part-introduction.md) | Part 2 Introduction | 1,000 words. |
+| [body/02-part/01-chapter-5.md](body/02-part/01-chapter-5.md) | Chapter 5 | Modular Design. |
+| [body/02-part/02-chapter-6.md](body/02-part/02-chapter-6.md) | Chapter 6 | Architecture and Quality Attributes. |
+| [body/02-part/03-chapter-7.md](body/02-part/03-chapter-7.md) | Chapter 7 | Data and State. |
+| [body/02-part/04-chapter-8.md](body/02-part/04-chapter-8.md) | Chapter 8 | APIs and Integration. |
+| [body/02-part/05-part-conclusion.md](body/02-part/05-part-conclusion.md) | Part 2 Conclusion | 500 words. |
+| [body/03-part/00-part-introduction.md](body/03-part/00-part-introduction.md) | Part 3 Introduction | 1,000 words. |
+| [body/03-part/01-chapter-9.md](body/03-part/01-chapter-9.md) | Chapter 9 | Code That Lasts. |
+| [body/03-part/02-chapter-10.md](body/03-part/02-chapter-10.md) | Chapter 10 | Testing Strategy. |
+| [body/03-part/03-chapter-11.md](body/03-part/03-chapter-11.md) | Chapter 11 | Static Assurance and Review. |
+| [body/03-part/04-chapter-12.md](body/03-part/04-chapter-12.md) | Chapter 12 | Debugging and Diagnosis. |
+| [body/03-part/05-part-conclusion.md](body/03-part/05-part-conclusion.md) | Part 3 Conclusion | 500 words. |
+| [body/04-part/00-part-introduction.md](body/04-part/00-part-introduction.md) | Part 4 Introduction | 1,000 words. |
+| [body/04-part/01-chapter-13.md](body/04-part/01-chapter-13.md) | Chapter 13 | Designing for Failure. |
+| [body/04-part/02-chapter-14.md](body/04-part/02-chapter-14.md) | Chapter 14 | Performance Engineering. |
+| [body/04-part/03-chapter-15.md](body/04-part/03-chapter-15.md) | Chapter 15 | Security Engineering. |
+| [body/04-part/04-chapter-16.md](body/04-part/04-chapter-16.md) | Chapter 16 | Privacy, Safety, and Responsible Software. |
+| [body/04-part/05-part-conclusion.md](body/04-part/05-part-conclusion.md) | Part 4 Conclusion | 500 words. |
+| [body/05-part/00-part-introduction.md](body/05-part/00-part-introduction.md) | Part 5 Introduction | 1,000 words. |
+| [body/05-part/01-chapter-17.md](body/05-part/01-chapter-17.md) | Chapter 17 | Builds, Packages, and Environments. |
+| [body/05-part/02-chapter-18.md](body/05-part/02-chapter-18.md) | Chapter 18 | Continuous Integration and Delivery. |
+| [body/05-part/03-chapter-19.md](body/05-part/03-chapter-19.md) | Chapter 19 | Deployment and Infrastructure. |
+| [body/05-part/04-chapter-20.md](body/05-part/04-chapter-20.md) | Chapter 20 | Observability and Incident Response. |
+| [body/05-part/05-part-conclusion.md](body/05-part/05-part-conclusion.md) | Part 5 Conclusion | 500 words. |
+| [body/06-part/00-part-introduction.md](body/06-part/00-part-introduction.md) | Part 6 Introduction | 1,000 words. |
+| [body/06-part/01-chapter-21.md](body/06-part/01-chapter-21.md) | Chapter 21 | Maintenance and Legacy Systems. |
+| [body/06-part/02-chapter-22.md](body/06-part/02-chapter-22.md) | Chapter 22 | Documentation and Knowledge. |
+| [body/06-part/03-chapter-23.md](body/06-part/03-chapter-23.md) | Chapter 23 | Teams, Process, and Organization. |
+| [body/06-part/04-chapter-24.md](body/06-part/04-chapter-24.md) | Chapter 24 | The Professional Engineer. |
+| [body/06-part/05-part-conclusion.md](body/06-part/05-part-conclusion.md) | Part 6 Conclusion | 500 words; closes the book. |
+| [back/00-appendix-a.md](back/00-appendix-a.md) | Appendix A | Engineering Templates and Checklists. |
+| [back/01-appendix-b.md](back/01-appendix-b.md) | Appendix B | Selected Exercise Solutions. |
+| [back/02-appendix-c.md](back/02-appendix-c.md) | Appendix C | Worked Case Study. |
+| [back/03-appendix-d.md](back/03-appendix-d.md) | Appendix D | Toolchain and Environment Guide. |
+| [back/04-glossary.md](back/04-glossary.md) | Glossary | Named back matter. |
+| [back/05-further-reading.md](back/05-further-reading.md) | Further Reading | Named back matter; no index. |
 
-**Stage 2 instruction.** Create the files in this order, copy each chapter’s outline entry into its file, add the architecture headings, and add one row per file to `status.md` with status `seeded`. Do not rename a file to repair a citation; repair the citation. Do not add a preface or index without updating this outline, `status.md`, and the budget.
+**Stage 2 record.** The files were created in this order, each received its own outline entry, the chapter architecture headings, and a `seeded` row in `status.md`. Do not rename a file to repair a citation; repair the citation. Do not add a preface or index without updating this outline, `status.md`, and the budget.
